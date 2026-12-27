@@ -1,0 +1,85 @@
+word,simplified_reference,original_variant,seed,category,confidence,matching_type,notes
+米,米,米,米,rice,context_dependent_food,token_and_char,Core rice seed; check against non-rice compounds such as 小米/虾米/花生米
+白米,白米,白米,米,rice,high_confidence_crop_specific,token_and_char,Polished white rice
+糯米,糯米,糯米,米,rice,high_confidence_crop_specific,token_and_char,Glutinous rice
+粳米,粳米,粳米,米,rice,high_confidence_crop_specific,token_and_char,Japonica / non-glutinous rice
+白米飯,白米饭,白米飯,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice dish (prioritized review #15)
+稻米,稻米,稻米,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice term (prioritized review #26)
+稻米飯,稻米饭,稻米飯,米,rice,high_confidence_crop_specific,token_and_char,Rice dish compound preventing double count of 稻米+饭
+稻米粥,稻米粥,稻米粥,米,rice,high_confidence_crop_specific,token_and_char,Rice congee compound preventing double count of 稻米+粥
+粳米飯,粳米饭,粳米飯,米,rice,high_confidence_crop_specific,token_and_char,Japonica rice dish preventing double count of 粳米+饭
+粳米粥,粳米粥,粳米粥,米,rice,high_confidence_crop_specific,token_and_char,Japonica rice congee preventing double count of 粳米+粥
+米店,米店,米店,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice shop (prioritized review #16)
+米鋪,米铺,米鋪,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice shop (prioritized review #20)
+米倉,米仓,米倉,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice storage place (prioritized review #5)
+租米,租米,租米,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rent in rice (prioritized review #19)
+討米,讨米,討米,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice term (prioritized review #21)
+米湯,米汤,米湯,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice broth (prioritized review #27)
+炒米,炒米,炒米,米,rice,high_confidence_crop_specific,token_and_char,Human-approved roasted rice (prioritized review #68)
+米糧,米粮,米糧,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice/grain provisions (prioritized review #78)
+柴米油鹽,柴米油盐,柴米油鹽,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice household staple idiom (prioritized review #94)
+魚米之鄉,鱼米之乡,魚米之鄉,米,rice,high_confidence_crop_specific,token_and_char,Human-approved rice-related idiom (prioritized review #296)
+飯,饭,飯,飯,rice,context_dependent_food,token_and_char,May refer to cooked rice or a generic meal (e.g. 酒饭)
+米飯,米饭,米飯,飯,rice,high_confidence_crop_specific,token_and_char,Cooked rice
+白飯,白饭,白飯,飯,rice,high_confidence_crop_specific,token_and_char,Plain cooked white rice
+水飯,水饭,水飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved water-steeped rice (prioritized review #22)
+泡飯,泡饭,泡飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved broth-steeped rice (prioritized review #23)
+乾飯,干饭,乾飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved cooked rice (prioritized review #29)
+湯飯,汤饭,湯飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved rice/soup meal (prioritized review #46)
+茶飯,茶饭,茶飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved tea and rice/meals (prioritized review #47)
+羹飯,羹饭,羹飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved ritual food offering (prioritized review #55)
+稀飯,稀饭,稀飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved rice congee (prioritized review #77)
+帶飯,带饭,帶飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved rice meal accompaniment (prioritized review #81)
+煮飯,煮饭,煮飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved cooking rice/meal (prioritized review #69)
+家常飯,家常饭,家常飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved home meal (prioritized review #80)
+菜飯,菜饭,菜飯,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved vegetable rice/meal (prioritized review #86)
+飯粒,饭粒,飯粒,飯,rice,high_confidence_crop_specific,token_and_char,Human-approved rice grain (prioritized review #104)
+粥,粥,粥,粥,rice,high_confidence_crop_specific,token_and_char,Human-approved standalone single-token 粥 as valid_rice (non-rice 小米粥/绿豆粥 excluded)
+米粥,米粥,米粥,粥,rice,high_confidence_crop_specific,token_and_char,Rice porridge/congee
+白粥,白粥,白粥,粥,rice,high_confidence_crop_specific,token_and_char,Plain white rice congee
+稀粥,稀粥,稀粥,粥,rice,context_dependent_food,token_and_char,Thin porridge; grain unspecified unless contextualized
+煮粥,煮粥,煮粥,粥,rice,high_confidence_crop_specific,token_and_char,Human-approved cooking rice porridge (prioritized review #97)
+臘八粥,腊八粥,臘八粥,粥,rice,high_confidence_crop_specific,token_and_char,Human-approved Laba porridge as rice (prioritized review #101)
+麥,麦,麥,麥,wheat,context_dependent_food,token_and_char,Generic grain/wheat seed; distinguish from 大麦/荞麦
+小麥,小麦,小麥,麥,wheat,high_confidence_crop_specific,token_and_char,Wheat
+麥子,麦子,麥子,麥,wheat,high_confidence_crop_specific,token_and_char,Wheat grain/crop
+打麥場,打麦场,打麥場,麥,wheat,high_confidence_crop_specific,token_and_char,Wheat threshing ground
+麵,面,麵,麵,wheat,context_dependent_food,token_and_char,Wheat flour/noodles (麵) preserved separately from face/surface (面); review non-food or compound edge cases manually
+麵粉,面粉,麵粉,麵,wheat,high_confidence_crop_specific,token_and_char,Wheat flour
+麵條,面条,麵條,麵,wheat,high_confidence_crop_specific,token_and_char,Wheat noodles
+白麵,白面,白麵,麵,wheat,context_dependent_food,token_and_char,White wheat flour (白麵); preserved separately from pale-faced 白面 (e.g. 白面書生)
+壽麵,寿面,壽麵,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved birthday wheat noodles (prioritized review #13)
+麵筋,面筋,麵筋,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat gluten (prioritized review #17)
+麵店,面店,麵店,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved noodle shop (prioritized review #18)
+炒麵,炒面,炒麵,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved stir-fried noodles/gluten (prioritized review #24)
+麵茶,面茶,麵茶,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved roasted wheat-flour tea (prioritized review #28)
+掛麵,挂面,挂面,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved dried fine noodles (prioritized review #30)
+牛肉麵,牛肉面,牛肉麵,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved beef wheat noodles (prioritized review #32)
+碗麵,碗面,碗麵,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved bowl of noodles (prioritized review #33)
+過水麵,过水面,過水麵,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved cold-rinsed noodles (prioritized review #35)
+麵團,面团,麵團,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat dough (prioritized review #37)
+麵碗,面碗,麵碗,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved noodle bowl (prioritized review #38)
+麵食,面食,麵食,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat-flour foods (prioritized review #39)
+麵糊,面糊,麵糊,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat flour paste (prioritized review #10)
+雜麵,杂面,雜面,麵,wheat,high_confidence_crop_specific,token_and_char,Human-approved mixed wheat noodles (prioritized review #93); check variant 雜面 if present
+出麵,出面,出麵,麵,wheat,context_dependent_food,token_and_char,Valid wheat when written 出麵 (noodles); distinct from non-food 出面 (appear/mirror)
+油麵,油面,油麵,麵,wheat,context_dependent_food,token_and_char,Valid wheat when written 油麵; distinct from non-food 油面; review figurative uses manually
+麵湯,面汤,麵湯,麵,wheat,context_dependent_food,token_and_char,Valid wheat when written 麵湯 (noodle soup); exclude 洗面湯 (face-washing water)
+餅,饼,餅,餅,wheat,context_dependent_food,token_and_char,Flatbread/cake; grain ingredient may be unspecified (distinguish 米饼)
+燒餅,烧饼,燒餅,餅,wheat,high_confidence_crop_specific,token_and_char,Baked wheat flatbread
+麵餅,面饼,麵餅,餅,wheat,high_confidence_crop_specific,token_and_char,Wheat flour flatbread/cake
+炊餅,炊饼,炊餅,餅,wheat,high_confidence_crop_specific,token_and_char,Steamed wheaten cake/bun (Wu Dalang's 炊餅 in Jin Ping Mei)
+餡餅,馅饼,餡餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved filled wheat pastry (prioritized review #12)
+蒸餅,蒸饼,蒸餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved steamed wheat bun (prioritized review #14)
+烙餅,烙饼,烙餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved griddled flatbread (prioritized review #25)
+春餅,春饼,春餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved spring pancake (prioritized review #31)
+薄餅,薄饼,薄餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved thin wheat pancake (prioritized review #34)
+酥餅,酥饼,酥餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved flaky wheat pastry (prioritized review #36)
+鬆餅,松饼,鬆餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat pastry (prioritized review #3)
+大餅,大饼,大餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved wheat flatbread (prioritized review #251)
+乳餅,乳饼,乳餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved cake/pastry as wheat (prioritized review #58)
+月餅,月饼,月餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved mooncake as wheat (prioritized review #62)
+餅饊,饼馓,餅饊,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved pastry and fried dough (prioritized review #64)
+果餅,果饼,菓餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved fruit pastry as wheat (prioritized review #83); historical variant 菓餅 retained in variant review
+糕餅,糕饼,糕餅,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved cake/pastry as wheat (prioritized review #85)
+餅餡,饼馅,餅餡,餅,wheat,high_confidence_crop_specific,token_and_char,Human-approved pastry filling as wheat (prioritized review #105)

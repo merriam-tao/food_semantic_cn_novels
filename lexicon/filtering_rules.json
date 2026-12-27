@@ -1,0 +1,768 @@
+{
+  "version": "2.0-traditional",
+  "description": "Traditional Chinese disambiguation rules adapted from filtering_rules.json v2.0. Preserves semantically distinct characters (e.g., 麵 vs 面, 穀 vs 谷, 薑 vs 姜). Human-approved decisions from previous review are preserved.",
+  "non_target_expressions": {
+    "面前": "non_food_spatial_expression",
+    "見面": "non_food_social_verb",
+    "臉面": "non_food_face_or_reputation",
+    "方面": "non_food_aspect_or_direction",
+    "體面": "non_food_dignity_or_appearance",
+    "顏面": "non_food_face_or_honor",
+    "面子": "non_food_reputation",
+    "面目": "non_food_appearance",
+    "面色": "non_food_complexion",
+    "面容": "non_food_facial_features",
+    "面皮": "non_food_facial_skin_or_pride",
+    "面貌": "non_food_appearance",
+    "面龐": "non_food_face",
+    "面孔": "non_food_face",
+    "面善": "non_food_familiar_face",
+    "面生": "non_food_unfamiliar_face",
+    "面相": "non_food_physiognomy",
+    "面嫩": "non_food_shy_or_young_looking",
+    "面薄": "non_food_thin_faced_or_shy",
+    "面黃": "non_food_sallow_face",
+    "面盆": "non_food_washbasin",
+    "面壁": "non_food_meditation_wall",
+    "面壁九年": "non_food_meditation_idiom",
+    "洗面": "non_food_face_washing",
+    "洗面湯": "non_food_face_washing_water",
+    "相面": "non_food_fortune_telling",
+    "露面": "non_food_appear_in_public",
+    "面見": "non_food_meet_in_person",
+    "面稟": "non_food_report_in_person",
+    "面議": "non_food_discuss_in_person",
+    "面試": "non_food_interview_or_exam",
+    "見了面": "non_food_met_in_person",
+    "初次見面": "non_food_first_meeting",
+    "聞名不如見面": "non_food_meeting_proverb",
+    "照面": "non_food_meet_face_to_face",
+    "會面": "non_food_social_meeting",
+    "上面": "non_food_spatial_direction",
+    "下面": "non_food_spatial_direction",
+    "裡面": "non_food_spatial_direction",
+    "外面": "non_food_spatial_direction",
+    "前面": "non_food_spatial_direction",
+    "後面": "non_food_spatial_direction",
+    "往前面": "non_food_spatial_direction",
+    "往後面": "non_food_spatial_direction",
+    "往裡面": "non_food_spatial_direction",
+    "背前面後": "non_food_behind_and_in_front",
+    "擺在面前": "non_food_placed_in_front",
+    "眼面前": "non_food_right_in_front",
+    "東面": "non_food_spatial_direction",
+    "西面": "non_food_spatial_direction",
+    "南面": "non_food_spatial_direction",
+    "北面": "non_food_spatial_direction",
+    "四面": "non_food_spatial_direction",
+    "四面八方": "non_food_all_directions",
+    "對面": "non_food_spatial_direction",
+    "對面鼓": "non_food_confrontation_proverb",
+    "當面": "non_food_in_person",
+    "當面鑼": "non_food_confrontation_proverb",
+    "當面言明": "non_food_state_in_person",
+    "當面錯過": "non_food_miss_in_person",
+    "不羞當面": "non_food_proverb",
+    "背面": "non_food_spatial_direction",
+    "反面": "non_food_opposite_side",
+    "反面無情": "non_food_turn_hostile",
+    "反面文章": "non_food_reverse_reading",
+    "正面": "non_food_front_side",
+    "側面": "non_food_side_view",
+    "表面": "non_food_surface",
+    "壁面": "non_food_wall_surface",
+    "地面": "non_food_ground_or_region",
+    "桌面": "non_food_tabletop_or_banquet",
+    "桌面上": "non_food_on_the_table",
+    "書面": "non_food_book_cover",
+    "封面": "non_food_front_cover",
+    "卷面": "non_food_exam_paper",
+    "鏡面": "non_food_mirror_surface",
+    "鐘面": "non_food_clock_surface",
+    "鞋面": "non_food_shoe_upper",
+    "合面": "non_food_layout_facing",
+    "一面": "non_food_adverb_or_side",
+    "一面倒": "non_food_pour_simultaneously",
+    "一面之交": "non_food_brief_acquaintance",
+    "一面之緣": "non_food_brief_encounter",
+    "一面之識": "non_food_brief_acquaintance",
+    "一面之辭": "non_food_one_sided_account",
+    "一面鏡子": "non_food_mirror_classifier",
+    "兩面": "non_food_two_sides",
+    "兩面三刀": "non_food_duplicity_idiom",
+    "三面": "non_food_three_sides",
+    "第二面": "non_food_plaque_side",
+    "第三面": "non_food_plaque_side",
+    "六面": "non_food_six_sides",
+    "七面": "non_food_seven_mirrors",
+    "八面": "non_food_eight_sides",
+    "全面": "non_food_comprehensive",
+    "片面": "non_food_one_sided",
+    "門面": "non_food_building_frontage",
+    "門面房": "non_food_shopfront_room",
+    "門面話": "non_food_lip_service",
+    "裝門面": "non_food_keep_up_appearances",
+    "鋪面": "non_food_shopfront",
+    "席面": "non_food_banquet_table",
+    "世面": "non_food_worldly_affairs",
+    "見世面": "non_food_see_the_world",
+    "見過世面": "non_food_experienced",
+    "局面": "non_food_situation",
+    "頭面": "non_food_hair_ornaments",
+    "體體面面": "non_food_dignified",
+    "不體面": "non_food_undignified",
+    "體面起來": "non_food_become_respectable",
+    "情面": "non_food_personal_feelings",
+    "薄面": "non_food_personal_face",
+    "面上": "non_food_surface_or_face",
+    "水面": "non_food_water_surface",
+    "滿面": "non_food_all_over_face",
+    "滿面笑容": "non_food_all_smiles",
+    "滿面春風": "non_food_beaming_face",
+    "笑容滿面": "non_food_all_smiles",
+    "汗流滿面": "non_food_sweating_face",
+    "淚流滿面": "non_food_tearful_face",
+    "怒容滿面": "non_food_angry_face",
+    "粉面": "non_food_powdered_face",
+    "粉面油頭": "non_food_made_up_appearance",
+    "油頭粉面": "non_food_made_up_appearance",
+    "粉面朱唇": "non_food_fair_face_red_lips",
+    "玉面": "non_food_jade_face",
+    "冷面": "non_food_cold_face",
+    "冷心冷面": "non_food_cold_hearted",
+    "鐵面": "non_food_stern_face",
+    "鐵面無私": "non_food_impartial_idiom",
+    "人面": "non_food_human_face",
+    "人面獸心": "non_food_idiom",
+    "獸面": "non_food_beast_mask",
+    "牛頭馬面": "non_food_mythological_guardians",
+    "青面獠牙": "non_food_fierce_appearance",
+    "面如土色": "non_food_ashen_face",
+    "面如傅粉": "non_food_fair_face",
+    "面如滿月": "non_food_round_face",
+    "面面相覷": "non_food_look_at_each_other",
+    "面面相看": "non_food_look_at_each_other",
+    "面紅耳熱": "non_food_flushed_face",
+    "面紅面赤": "non_food_flushed_face",
+    "面黃肌瘦": "non_food_facial_appearance",
+    "心慈面軟": "non_food_soft_hearted",
+    "心活面軟": "non_food_soft_hearted",
+    "蓬頭垢面": "non_food_disheveled_face",
+    "改頭換面": "non_food_idiom",
+    "知人知面不知心": "non_food_proverb",
+    "不看僧面看佛面": "non_food_proverb",
+    "別開生面": "non_food_idiom",
+    "方面大耳": "non_food_square_faced",
+    "迎面": "non_food_head_on",
+    "劈面": "non_food_right_in_the_face",
+    "拂面": "non_food_brush_past_face",
+    "撲面": "non_food_blow_in_face",
+    "仰面": "non_food_face_upward",
+    "掩面": "non_food_cover_face",
+    "掩面而泣": "non_food_cover_face_weeping",
+    "面向": "non_food_facing_direction",
+    "面朝": "non_food_facing_direction",
+    "面對": "non_food_face_to_face",
+    "八面威風": "non_food_idiom",
+    "十面埋伏": "non_food_idiom",
+    "千人一面": "non_food_idiom",
+    "白面書生": "non_food_pale_faced_scholar",
+    "兩頭白面": "non_food_double_dealing",
+    "麵包": "non_food_jieba_boundary_artifact",
+    "麵漿": "human_excluded_non_food_adhesive",
+    "大麥": "non_wheat_grain_barley",
+    "蕎麥": "non_wheat_grain_buckwheat",
+    "燕麥": "non_wheat_grain_oats",
+    "麥冬": "non_wheat_medicinal_herb",
+    "菽麥": "non_food_ignorance_idiom",
+    "小米": "non_rice_grain_millet",
+    "小米粥": "non_rice_grain_millet_porridge",
+    "小米兒粥": "non_rice_grain_millet_porridge",
+    "小米飯": "non_rice_grain_millet_meal",
+    "綠豆粥": "non_rice_mung_bean_porridge",
+    "黃米": "non_rice_grain_millet_or_slang",
+    "黃米麵": "non_wheat_millet_flour",
+    "玉米麵": "non_wheat_maize_flour",
+    "米麵": "human_excluded_mixed_rice_wheat_flour",
+    "粟米": "non_rice_grain_foxtail_millet",
+    "高粱米": "non_rice_grain_sorghum",
+    "蝦米": "non_grain_dried_shrimp",
+    "花生米": "non_grain_peanut",
+    "薏米": "non_rice_grain_jobs_tears",
+    "米酒": "human_excluded_neither_rice_nor_wheat",
+    "米醋": "human_excluded_non_target",
+    "米粒": "human_excluded_figurative_size",
+    "米元章": "non_food_proper_name",
+    "一米": "non_food_proper_name_merge",
+    "江米": "non_food_street_name_in_RS",
+    "米爛成倉": "human_excluded_idiom",
+    "等米下鍋": "human_excluded_idiom",
+    "數米量柴": "human_excluded_idiom",
+    "柴米": "human_excluded_generic_idiom",
+    "耿餅": "non_wheat_dried_persimmon_cake",
+    "香餅": "non_food_incense_tablet",
+    "餅子": "non_food_incense_tablet",
+    "畫餅": "non_food_idiom",
+    "頓飯": "non_food_figurative_time_interval",
+    "噴飯": "non_food_idiom_laughing",
+    "一鍋粥": "non_food_idiom_chaos",
+    "喫飯": "human_excluded_generic_meal",
+    "喫了飯": "human_excluded_generic_meal",
+    "喫完飯": "human_excluded_generic_meal",
+    "喫過飯": "human_excluded_generic_meal",
+    "喫晚飯": "human_excluded_generic_meal",
+    "用飯": "human_excluded_generic_meal",
+    "早飯": "human_excluded_generic_meal",
+    "午飯": "human_excluded_generic_meal",
+    "中飯": "human_excluded_generic_meal",
+    "晚飯": "human_excluded_generic_meal",
+    "夜飯": "human_excluded_generic_meal",
+    "便飯": "human_excluded_generic_meal",
+    "齋飯": "human_excluded_generic_meal",
+    "下飯": "human_excluded_generic_side_dishes",
+    "飯食": "human_excluded_generic_food",
+    "飯菜": "human_excluded_generic_meal",
+    "一頓飯": "human_excluded_generic_meal_or_duration",
+    "飯時": "human_excluded_time_expression",
+    "飯後": "human_excluded_time_expression",
+    "飯前": "human_excluded_time_expression",
+    "飯店": "human_excluded_establishment",
+    "飯桌": "human_excluded_furniture",
+    "飯碗": "human_excluded_utensil_or_idiom",
+    "飯盒": "human_excluded_container",
+    "飯錢": "human_excluded_money",
+    "做飯": "human_excluded_generic_meal",
+    "做飯喫": "human_excluded_generic_meal",
+    "買飯": "human_excluded_generic_meal",
+    "送飯": "human_excluded_generic_meal",
+    "餵飯": "human_excluded_generic_meal",
+    "弄飯": "human_excluded_generic_meal",
+    "討飯": "human_excluded_begging",
+    "要飯": "human_excluded_begging",
+    "碗飯": "human_excluded_generic_meal_or_livelihood",
+    "兩碗飯": "human_excluded_generic_meal",
+    "熱飯": "human_excluded_generic_meal",
+    "熟飯": "human_excluded_generic_meal",
+    "現成飯": "human_excluded_generic_meal",
+    "三茶六飯": "human_excluded_idiom",
+    "清茶淡飯": "human_excluded_idiom",
+    "酒醉飯飽": "human_excluded_idiom",
+    "飯來張口": "human_excluded_idiom",
+    "混飯喫": "human_excluded_idiom",
+    "茶飯無心": "human_excluded_idiom"
+  },
+  "ambiguous_expressions": {
+    "酒飯": "generic_meal_and_drink_unspecified_grain",
+    "飯": "generic_cooked_grain_or_meal",
+    "熬粥": "ambiguous_porridge_cooking_unspecified_grain",
+    "稀粥": "unspecified_grain_thin_porridge",
+    "盛飯": "generic_meal_serving",
+    "燒飯": "generic_meal_cooking",
+    "米麥": "mixed_wheat_and_rice_coordination",
+    "餅": "unspecified_grain_flatbread_or_cake",
+    "麥": "generic_wheat_or_barley_without_qualifier"
+  },
+  "reclassification_rules": {
+    "米餅": {
+      "status": "valid_rice",
+      "category": "rice",
+      "seed": "米",
+      "reason": "rice_based_cake_reclassified_from_wheat_seed"
+    }
+  },
+  "traditional_character_disambiguation": {
+    "wheat_flour_original_chars": [
+      "麵",
+      "麪",
+      "糆"
+    ],
+    "non_food_original_chars": [
+      "面"
+    ],
+    "mian_compound_rules": {
+      "麵": {
+        "if_original_contains_wheat_char": {
+          "status": "valid_wheat",
+          "reason": "traditional_char_麵_indicates_flour_or_noodle"
+        },
+        "else_if_non_food_context_nearby": {
+          "status": "non_target",
+          "reason": "non_food_face_or_spatial_context_with_面"
+        },
+        "else": {
+          "status": "ambiguous",
+          "reason": "ambiguous_mian_requires_manual_review"
+        }
+      },
+      "白麵": {
+        "if_original_contains_wheat_char": {
+          "status": "valid_wheat",
+          "reason": "traditional_form_白麵_indicates_wheat_flour"
+        },
+        "else_if_non_food_context_nearby": {
+          "status": "non_target",
+          "reason": "non_food_complexion_context_with_白面"
+        },
+        "else": {
+          "status": "ambiguous",
+          "reason": "ambiguous_白麵_requires_manual_review"
+        }
+      },
+      "出麵": {
+        "if_original_contains_wheat_char": {
+          "status": "valid_wheat",
+          "reason": "human_approved_出麵_as_wheat_noodles"
+        },
+        "else_if_non_food_context_nearby": {
+          "status": "non_target",
+          "reason": "non_food_出面_mirror_or_appear"
+        },
+        "else": {
+          "status": "non_target",
+          "reason": "human_excluded_出面_without_麵"
+        }
+      },
+      "油麵": {
+        "if_original_contains_wheat_char": {
+          "status": "valid_wheat",
+          "reason": "human_approved_油麵_noodles_component_valid_wheat"
+        },
+        "else_if_non_food_context_nearby": {
+          "status": "non_target",
+          "reason": "non_food_油面_without_麵"
+        },
+        "else": {
+          "status": "ambiguous",
+          "reason": "ambiguous_油麵_requires_manual_review"
+        }
+      },
+      "麵湯": {
+        "if_original_contains_wheat_char": {
+          "status": "valid_wheat",
+          "reason": "human_approved_麵湯_as_wheat"
+        },
+        "else_if_non_food_context_nearby": {
+          "status": "non_target",
+          "reason": "non_food_洗面湯_face_washing_water"
+        },
+        "else": {
+          "status": "non_target",
+          "reason": "human_excluded_面湯_without_麵"
+        }
+      }
+    },
+    "non_food_mian_neighbors": [
+      "書生",
+      "皮",
+      "色",
+      "容",
+      "目",
+      "貌",
+      "子",
+      "孔",
+      "龐",
+      "前",
+      "後",
+      "上",
+      "下",
+      "裡",
+      "裏",
+      "外",
+      "東",
+      "西",
+      "南",
+      "北",
+      "見",
+      "臉",
+      "顏",
+      "體",
+      "方",
+      "對",
+      "當",
+      "背",
+      "表",
+      "洗",
+      "抹",
+      "照",
+      "仰",
+      "俯"
+    ]
+  },
+  "high_confidence_valid": {
+    "白米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "糯米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "粳米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "米飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "白飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "米粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "白粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "high_confidence_rice_lexicon"
+    },
+    "白米飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "稻米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "稻米飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice_compound"
+    },
+    "稻米粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice_compound"
+    },
+    "粳米飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice_compound"
+    },
+    "粳米粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice_compound"
+    },
+    "米店": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "米鋪": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "米倉": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "租米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "討米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "水飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "泡飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "米湯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "乾飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "湯飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "茶飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "羹飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "稀飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "帶飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "柴米油鹽": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "煮粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "臘八粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "飯粒": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "炒米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "煮飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "米糧": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "家常飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "菜飯": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "魚米之鄉": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_rice"
+    },
+    "粥": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "human_approved_standalone_粥_as_valid_rice"
+    },
+    "米": {
+      "status": "valid_rice",
+      "category": "rice",
+      "reason": "core_rice_seed_not_in_non_rice_compound"
+    },
+    "小麥": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "麥子": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "打麥場": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "麵粉": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "麵條": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "燒餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "麵餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "炊餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "high_confidence_wheat_lexicon"
+    },
+    "餡餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "壽麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "蒸餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵筋": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵店": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "炒麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "烙餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵茶": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "掛麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "春餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "牛肉麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "碗麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "薄餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "過水麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "酥餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵團": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵碗": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵食": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "麵糊": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "鬆餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "大餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "乳餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "月餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "餅饊": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "果餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "糕餅": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "雜麵": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    },
+    "餅餡": {
+      "status": "valid_wheat",
+      "category": "wheat",
+      "reason": "human_approved_wheat"
+    }
+  }
+}

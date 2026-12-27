@@ -1,0 +1,13 @@
+source_char,target_char,mapping_type,source_reference,notes,approved
+麪,麵,variant_character_mapping,Kangxi / Unicode Unihan,Historical variant of 麵 (flour/noodle); review in corpus before enabling. Do NOT map 麵<->面.,false
+餠,餅,variant_character_mapping,Unicode Unihan,Historical variant of 餅; review in corpus before enabling.,false
+飰,飯,variant_character_mapping,Unicode Unihan,Historical variant of 飯; review in corpus before enabling.,false
+喫,吃,variant_character_mapping,Traditional/variant orthography,Common Ming-Qing variant of 吃; keep unapproved unless needed.,false
+糆,麵,variant_character_mapping,Unicode Unihan,Rare variant of 麵; review in corpus before enabling.,false
+秔,粳,variant_character_mapping,Unicode Unihan,Variant of 粳 (nonglutinous rice); review in corpus before enabling.,false
+稬,糯,variant_character_mapping,Unicode Unihan,Variant of 糯 (glutinous rice); review in corpus before enabling.,false
+囬,回,historical_variant_candidate,Kangxi / JPM Mengmeiguan pilot,Previously approved in simplified JPM Ch.1 run; keep false until verified for traditional pipeline.,false
+菓,果,historical_variant_candidate,Kangxi / JPM Mengmeiguan pilot,Previously approved in simplified JPM Ch.1 run (e.g. 菓餅); keep false until verified for traditional pipeline.,false
+羙,美,historical_variant_candidate,Kangxi / JPM Mengmeiguan pilot,Previously approved in simplified JPM Ch.1 run; keep false until verified for traditional pipeline.,false
+湏,須,historical_variant_candidate,Kangxi / JPM Mengmeiguan pilot,Previously approved in simplified JPM Ch.1 run; keep false until verified for traditional pipeline.,false
+砲,炮,historical_variant_candidate,Kangxi / JPM Mengmeiguan pilot,Previously approved in simplified JPM Ch.1 run; keep false until verified for traditional pipeline.,false
