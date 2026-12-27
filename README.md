@@ -1,4 +1,4 @@
-# food_lexicons_Chn_novels
+# food_lexicons_cn_novels
 
 # Report Materials: Traditional Chinese Results Summary & Comparison
 
