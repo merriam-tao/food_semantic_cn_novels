@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1470.4100791666665 3086.695" width="1470.4100791666665" height="3086.695" style="--bg:#FFFFFF;--fg:#1E293B;--line:#64748B;--muted:#475569;--surface:#F8FAFC;--border:#CBD5E1;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="SRC" data-label="1. Reused Traditional Corpora">
+  <rect x="444.9982875000001" y="158.7" width="359.97599999999994" height="317.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="444.9982875000001" y="158.7" width="359.97599999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="456.9982875000001" y="172.7" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. Reused Traditional Corpora</text>
+</g>
+<g class="subgraph" data-id="PREP" data-label="2. Preprocessing &amp; Extraction (--stage preprocess)">
+  <rect x="149.24816250000006" y="536.4" width="819.5307999999999" height="1138.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="149.24816250000006" y="536.4" width="819.5307999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="161.24816250000006" y="550.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. Preprocessing &amp; Extraction (--stage preprocess)</text>
+</g>
+<g class="subgraph" data-id="ANALYZE" data-label="3. Downstream Literary Analysis (--stage analyze)">
+  <rect x="461.84039642857147" y="2172.695" width="861.8421428571427" height="874" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="461.84039642857147" y="2172.695" width="861.8421428571427" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="473.84039642857147" y="2186.695" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Downstream Literary Analysis (--stage analyze)</text>
+</g>
+<polyline class="edge" data-from="CFG" data-to="NORM" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="710.7297928571429,110.7 710.7297928571429,146.7 433.9982875000001,146.7 433.9982875000001,518.4 487.1059125000001,518.4 487.10591250000004,750.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CFG" data-to="TOK" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="675.7320785714285,110.7 675.7320785714285,134.7 364.1150011904763,134.7 364.1150011904763,518.4 391.33316250000007,518.4 391.33316250000007,968.8000000000001 403.74653750000004,968.8000000000001 403.74653750000004,1004.8000000000001" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CFG" data-to="EXT" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="745.7275071428571,110.7 745.7275071428571,146.7 943.6210249999999,146.7 943.6210249999999,518.4 917.8906625,518.4 917.8906625,1223.1000000000001 832.3859625,1223.1000000000001 832.3859625,1259.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CFG" data-to="FREQ" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="640.7343642857143,110.7 640.7343642857143,122.7 129.74200000000005,122.7 129.74200000000005,2142.695 560.3635964285713,2142.695 560.3635964285713,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CFG" data-to="CTX" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="780.7252214285713,110.7 780.7252214285713,134.7 1200.5360791666665,134.7 1200.5360791666665,2154.695 1231.9233964285713,2154.695 1231.9233964285713,2282.4950000000003 1100.0987297619047,2282.4950000000003 1100.0987297619047,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CFG" data-to="EVAL" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="815.7229357142858,110.7 815.7229357142858,122.7 1422.4100791666665,122.7 1422.4100791666665,2154.695 1306.682539285714,2154.695 1306.682539285714,2744.795 1208.4337535714285,2744.795 1208.4337535714285,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CLN" data-to="NORM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="624.9862875000001,460.4 624.9862875000001,518.4 571.8786625,518.4 571.8786625,750.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT_OUT" data-to="GATE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="827.5694625,1634.8000000000002 827.5694625000001,1716.8000000000002 894.8849720238095,1716.8000000000002 894.8849720238095,1716.8000000000002 967.1405553571428,1716.8000000000002 967.1405553571428,1782.3991666666668" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GATE" data-to="EXT" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="if lexicon/variants updated,
+rerun normalize/tokenize/extract" points="1074.338888690476,1782.3991666666668 1074.338888690476,1716.8000000000002 1079.2789625,1716.8000000000002 1079.2789625,518.4 951.7789625,518.4 951.7789624999998,1235.1000000000001 887.1625624999999,1235.1000000000001 887.1625624999999,1259.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GATE" data-to="FREQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="after review complete" points="940.3409720238096,1969.9962500000001 940.3409720238096,2062.395 392.3702,2062.395 392.3702,2106.695 739.3651964285714,2106.695 739.3651964285714,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GATE" data-to="CTX" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="after review complete" points="1020.7397220238095,2050.395 1020.7397220238095,2086.395 1021.9041345238095,2086.395 1021.9041345238095,2154.695 928.1483964285715,2154.695 928.1483964285715,2282.4950000000003 1000.6533964285713,2282.4950000000003 1000.6533964285713,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GATE" data-to="EVAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="human_label complete" points="1101.1384720238095,1969.9962500000001 1101.1384720238095,2086.395 1268.0360791666665,2086.395 1268.0360791666665,2154.695 1244.9233964285713,2154.695 1244.9233964285713,2720.795 1110.9154678571426,2720.795 1110.9154678571426,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK_OUT" data-to="FREQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="tokenized JSONL
+(denominators)" points="377.0992375000001,1211.1 377.0992375,1991.795 204.96620000000001,1991.795 204.96620000000001,2130.695 620.0307964285714,2130.695 620.0307964285714,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT_OUT" data-to="FREQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="target_occurrences.csv" points="737.2822624999999,1634.8000000000002 737.2822624999999,1646.8000000000002 420.3938375,1646.8000000000002 420.3938375000001,2003.795 326.8702,2003.795 326.8702,2118.695 679.6979964285715,2118.695 679.6979964285714,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK_OUT" data-to="CTX" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="tokenized JSONL
+(sentence contexts)" points="430.3938375,1211.1 430.3938375000001,2003.795 456.12420000000003,2003.795 456.12420000000003,2094.695 835.7658964285713,2094.695 835.7658964285714,2306.495 901.2080630952381,2306.495 901.2080630952381,2321.8749999999995" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT_OUT" data-to="CTX" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="target_occurrences.csv" points="782.4258625,1634.8000000000002 782.4258625,2018.0950000000003 769.3682220238095,2018.0950000000003 769.3682220238095,2082.695 770.5326345238095,2082.695 770.5326345238095,2082.695 878.4257297619047,2082.695 878.4257297619048,2294.495 950.9307297619048,2294.495 950.9307297619048,2321.8749999999995" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT_OUT" data-to="EVAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="manual_evaluation_sample.csv
++ automatic_predictions.csv" points="872.7130625,1634.8000000000002 872.7130625,1704.8000000000002 1333.9480791666665,1704.8000000000002 1333.9480791666665,2142.695 1275.8029678571427,2142.695 1275.8029678571427,2732.795 1159.6746107142858,2732.795 1159.6746107142858,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK_OUT" data-to="EVAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="re-extract w=10" points="323.80463750000007,1211.1 323.80463750000007,1979.795 80,1979.795 80,2154.695 477.84039642857147,2154.695 477.84039642857147,2744.795 964.6380392857143,2744.795 964.6380392857143,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RAW" data-to="CLN" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="only if --stage clean" points="624.9862875000001,273.4 624.9862875000001,389.7" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VMAP" data-to="NORM" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="approved=true only" points="745.3846625,634.2 745.3846625,714.5 656.6514125,714.5 656.6514125,750.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NORM" data-to="NORM_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="571.8786625,821.2 571.8786625,869.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NORM_OUT" data-to="TOK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="571.8786625,956.8 571.8786625,968.8 470.36478750000003,968.8 470.36478750000003,1004.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DICT" data-to="TOK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="273.29066250000005,956.8 273.29066250000005,968.8 337.12828750000006,968.8 337.12828750000006,1004.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK" data-to="TOK_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="403.74653750000004,1075.5 403.74653750000004,1123.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK_OUT" data-to="EXT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="483.68843749999996,1211.1 483.68843749999996,1235.1 722.8327625,1235.1 722.8327625,1259.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LEX" data-to="EXT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="720.5790625,1211.1 720.5790625,1223.1 777.6093625,1223.1 777.6093625,1259.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT" data-to="SAMP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="759.3504958333333,1329.8000000000002 759.3504958333333,1341.8000000000002 725.7841625,1341.8000000000002 725.7841625,1377.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SAMP" data-to="EXT_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="725.7841625,1448.5 725.7841625,1460.5 767.3779958333332,1460.5 767.3779958333332,1496.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXT" data-to="EXT_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="850.6448291666667,1329.8000000000002 850.6448291666667,1341.8000000000002 884.2111625,1341.8000000000002 884.2111625,1460.5 842.6173291666667,1460.5 842.6173291666667,1496.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FREQ" data-to="FREQ_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="649.8643964285714,2392.5750000000003 649.8643964285714,2504.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SW" data-to="CTX" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1080.5358964285715,2270.4950000000003 1080.5358964285715,2282.4950000000003 1050.3760630952381,2282.4950000000003 1050.3760630952381,2321.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CTX" data-to="CTX_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1000.6533964285715,2426.375 1000.6533964285713,2470.9950000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CTX_OUT" data-to="EVAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="w=5 similarities &amp;
+top associations" points="1000.6533964285713,2626.195 1000.6533964285713,2720.795 1062.156325,2720.795 1062.156325,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FREQ_OUT" data-to="EVAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Table 1-2 inputs" points="649.8643964285714,2592.3950000000004 649.8643964285714,2732.795 1013.3971821428571,2732.795 1013.3971821428571,2756.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EVAL" data-to="EVAL_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1086.5358964285715,2844.3950000000004 1086.5358964285715,2892.3950000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="GATE" data-to="EXT" data-label="if lexicon/variants updated,
+rerun normalize/tokenize/extract">
+  <rect x="992.7789625000001" y="1641.2000000000003" width="172.684" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1079.1209625000001" y="1663.5000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1079.1209625000001" dy="-3.3000000000000007">if lexicon/variants updated,</tspan><tspan x="1079.1209625000001" dy="14.3">rerun normalize/tokenize/extract</tspan></text>
+</g>
+<g class="edge-label" data-from="GATE" data-to="FREQ" data-label="after review complete">
+  <rect x="333.8702" y="2069.395" width="116.25400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="391.9972" y="2084.545" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">after review complete</text>
+</g>
+<g class="edge-label" data-from="GATE" data-to="CTX" data-label="after review complete">
+  <rect x="963.4041345238095" y="2093.395" width="116.25400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1021.5311345238094" y="2108.545" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">after review complete</text>
+</g>
+<g class="edge-label" data-from="GATE" data-to="EVAL" data-label="human_label complete">
+  <rect x="1207.5360791666665" y="2093.395" width="120.41200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1267.7420791666664" y="2108.545" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">human_label complete</text>
+</g>
+<g class="edge-label" data-from="TOK_OUT" data-to="FREQ" data-label="tokenized JSONL
+(denominators)">
+  <rect x="153.96620000000001" y="2079.0950000000003" width="101.404" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="204.6682" y="2101.3950000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="204.6682" dy="-3.3000000000000007">tokenized JSONL</tspan><tspan x="204.6682" dy="14.3">(denominators)</tspan></text>
+</g>
+<g class="edge-label" data-from="EXT_OUT" data-to="FREQ" data-label="target_occurrences.csv">
+  <rect x="259.37020000000007" y="2025.0950000000003" width="134.074" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="326.40720000000005" y="2040.2450000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">target_occurrences.csv</text>
+</g>
+<g class="edge-label" data-from="TOK_OUT" data-to="CTX" data-label="tokenized JSONL
+(sentence contexts)">
+  <rect x="401.12420000000003" y="2010.795" width="109.72000000000003" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="455.98420000000004" y="2033.095" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="455.98420000000004" dy="-3.3000000000000007">tokenized JSONL</tspan><tspan x="455.98420000000004" dy="14.3">(sentence contexts)</tspan></text>
+</g>
+<g class="edge-label" data-from="EXT_OUT" data-to="CTX" data-label="target_occurrences.csv">
+  <rect x="701.8682220238095" y="2025.0950000000003" width="134.074" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="768.9052220238095" y="2040.2450000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">target_occurrences.csv</text>
+</g>
+<g class="edge-label" data-from="EXT_OUT" data-to="EVAL" data-label="manual_evaluation_sample.csv
++ automatic_predictions.csv">
+  <rect x="1251.4480791666665" y="2034.7950000000003" width="164.96200000000002" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1333.9290791666665" y="2057.0950000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1333.9290791666665" dy="-3.3000000000000007">manual_evaluation_sample.csv</tspan><tspan x="1333.9290791666665" dy="14.3">+ automatic_predictions.csv</tspan></text>
+</g>
+<g class="edge-label" data-from="TOK_OUT" data-to="EVAL" data-label="re-extract w=10">
+  <rect x="36" y="2105.395" width="87.74200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="79.87100000000001" y="2120.545" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">re-extract w=10</text>
+</g>
+<g class="edge-label" data-from="RAW" data-to="CLN" data-label="only if --stage clean">
+  <rect x="571.4862875000001" y="316.4" width="106.15600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="624.5642875000001" y="331.54999999999995" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">only if --stage clean</text>
+</g>
+<g class="edge-label" data-from="VMAP" data-to="NORM" data-label="approved=true only">
+  <rect x="689.8846625" y="677.2" width="110.90800000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="745.3386625" y="692.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">approved=true only</text>
+</g>
+<g class="edge-label" data-from="CTX_OUT" data-to="EVAL" data-label="w=5 similarities &amp;
+top associations">
+  <rect x="952.1533964285713" y="2669.1949999999997" width="96.05800000000004" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1000.1823964285713" y="2691.495" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1000.1823964285713" dy="-3.3000000000000007">w=5 similarities &amp;</tspan><tspan x="1000.1823964285713" dy="14.3">top associations</tspan></text>
+</g>
+<g class="edge-label" data-from="FREQ_OUT" data-to="EVAL" data-label="Table 1-2 inputs">
+  <rect x="605.3643964285715" y="2676.345" width="88.33600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="649.5323964285715" y="2691.495" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Table 1-2 inputs</text>
+</g>
+<g class="node" data-id="CFG" data-label="config_traditional.py
+(paths, seeds 米/飯/粥 &amp; 麥/麵/餅,
+window=5/10, min_freq=3, seed=42)" data-shape="rectangle">
+  <rect x="605.73665" y="40" width="244.984" height="70.7" rx="0" ry="0" fill="#f4f4f4" stroke="#666666" stroke-width="0.75" />
+  <text x="728.22865" y="75.35" text-anchor="middle" font-size="13" font-weight="500" fill="#222"><tspan x="728.22865" dy="-12.350000000000001">config_traditional.py</tspan><tspan x="728.22865" dy="16.900000000000002">(paths, seeds 米/飯/粥 &amp; 麥/麵/餅,</tspan><tspan x="728.22865" dy="16.900000000000002">window=5/10, min_freq=3, seed=42)</tspan></text>
+</g>
+<g class="node" data-id="GATE" data-label="Manual Annotation Checkpoint
+(--stage review-checkpoint)
+1. Review unresolved variants &amp; tokenization
+2. Review ambiguous food hits
+3. Fill human_label in
+manual_evaluation_sample.csv" data-shape="diamond">
+  <polygon points="1020.7397220238095,1728.8000000000002 1181.5372220238094,1889.5975 1020.7397220238095,2050.395 859.9422220238096,1889.5975" fill="#fff4e5" stroke="#d9822b" stroke-width="2px" />
+  <text x="1020.7397220238095" y="1889.5975" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="1020.7397220238095" dy="-37.70000000000001">Manual Annotation Checkpoint</tspan><tspan x="1020.7397220238095" dy="16.900000000000002">(--stage review-checkpoint)</tspan><tspan x="1020.7397220238095" dy="16.900000000000002">1. Review unresolved variants &amp; tokenization</tspan><tspan x="1020.7397220238095" dy="16.900000000000002">2. Review ambiguous food hits</tspan><tspan x="1020.7397220238095" dy="16.900000000000002">3. Fill human_label in</tspan><tspan x="1020.7397220238095" dy="16.900000000000002">manual_evaluation_sample.csv</tspan></text>
+</g>
+<g class="node" data-id="RAW" data-label="data/raw/{JPM,RS,RLC}_github
+(optional --stage clean via
+scripts/01_collect_corpus.py &amp; 02_clean_text.py)" data-shape="rectangle">
+  <rect x="460.9982875000001" y="202.7" width="327.97599999999994" height="70.7" rx="0" ry="0" fill="#e8f1f5" stroke="#264653" stroke-width="1.5px" />
+  <text x="624.9862875000001" y="238.04999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="624.9862875000001" dy="-12.350000000000001">data/raw/{JPM,RS,RLC}_github</tspan><tspan x="624.9862875000001" dy="16.900000000000002">(optional --stage clean via</tspan><tspan x="624.9862875000001" dy="16.900000000000002">scripts/01_collect_corpus.py &amp; 02_clean_text.py)</tspan></text>
+</g>
+<g class="node" data-id="CLN" data-label="data/processed/cleaned/
+{JPM,RS,RLC}_cleaned.jsonl
++ data/corpus_metadata.csv" data-shape="rectangle">
+  <rect x="517.6847875000001" y="389.7" width="214.60299999999995" height="70.7" rx="0" ry="0" fill="#e8f1f5" stroke="#264653" stroke-width="1.5px" />
+  <text x="624.9862875000001" y="425.05" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="624.9862875000001" dy="-12.350000000000001">data/processed/cleaned/</tspan><tspan x="624.9862875000001" dy="16.900000000000002">{JPM,RS,RLC}_cleaned.jsonl</tspan><tspan x="624.9862875000001" dy="16.900000000000002">+ data/corpus_metadata.csv</tspan></text>
+</g>
+<g class="node" data-id="NORM" data-label="Stage 1C: 03_normalize_traditional.py
+Unicode NFC + line-ending normalization
+OpenCC DISABLED | Protected: 麵/面, 穀/谷, 薑/姜" data-shape="rectangle">
+  <rect x="402.33316250000007" y="750.5" width="339.0909999999999" height="70.7" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="571.8786625" y="785.85" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="571.8786625" dy="-12.350000000000001">Stage 1C: 03_normalize_traditional.py</tspan><tspan x="571.8786625" dy="16.900000000000002">Unicode NFC + line-ending normalization</tspan><tspan x="571.8786625" dy="16.900000000000002">OpenCC DISABLED | Protected: 麵/面, 穀/谷, 薑/姜</tspan></text>
+</g>
+<g class="node" data-id="VMAP" data-label="lexicon_traditional/variant_character_map.csv
+(optional; ENABLE_VARIANT_MAPPING=False)" data-shape="rectangle">
+  <rect x="582.8786625" y="580.4" width="325.0119999999999" height="53.800000000000004" rx="0" ry="0" fill="#f4f4f4" stroke="#666666" stroke-width="0.75" />
+  <text x="745.3846625" y="607.3" text-anchor="middle" font-size="13" font-weight="500" fill="#222"><tspan x="745.3846625" dy="-3.9000000000000012">lexicon_traditional/variant_character_map.csv</tspan><tspan x="745.3846625" dy="16.900000000000002">(optional; ENABLE_VARIANT_MAPPING=False)</tspan></text>
+</g>
+<g class="node" data-id="NORM_OUT" data-label="data/processed_traditional/normalized/
+*_normalized.jsonl
++ normalization_summary / conversion_log /
+unresolved_variant_characters.csv" data-shape="rectangle">
+  <rect x="422.7106625" y="869.2" width="298.33599999999996" height="87.60000000000001" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="571.8786625" y="913" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="571.8786625" dy="-20.8">data/processed_traditional/normalized/</tspan><tspan x="571.8786625" dy="16.900000000000002">*_normalized.jsonl</tspan><tspan x="571.8786625" dy="16.900000000000002">+ normalization_summary / conversion_log /</tspan><tspan x="571.8786625" dy="16.900000000000002">unresolved_variant_characters.csv</tspan></text>
+</g>
+<g class="node" data-id="TOK" data-label="Stage 1D-1E: 04_tokenize_traditional.py
+(reuses scripts/04_tokenize.py)
+Jieba HMM=False, cut_all=False" data-shape="rectangle">
+  <rect x="270.51003750000007" y="1004.8" width="266.47299999999996" height="70.7" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="403.74653750000004" y="1040.1499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="403.74653750000004" dy="-12.350000000000001">Stage 1D-1E: 04_tokenize_traditional.py</tspan><tspan x="403.74653750000004" dy="16.900000000000002">(reuses scripts/04_tokenize.py)</tspan><tspan x="403.74653750000004" dy="16.900000000000002">Jieba HMM=False, cut_all=False</tspan></text>
+</g>
+<g class="node" data-id="DICT" data-label="lexicon_traditional/dict.txt.big
++ jieba_userdict.txt (91 entries)" data-shape="rectangle">
+  <rect x="165.24816250000006" y="903" width="216.08499999999998" height="53.800000000000004" rx="0" ry="0" fill="#f4f4f4" stroke="#666666" stroke-width="0.75" />
+  <text x="273.29066250000005" y="929.9" text-anchor="middle" font-size="13" font-weight="500" fill="#222"><tspan x="273.29066250000005" dy="-3.9000000000000012">lexicon_traditional/dict.txt.big</tspan><tspan x="273.29066250000005" dy="16.900000000000002">+ jieba_userdict.txt (91 entries)</tspan></text>
+</g>
+<g class="node" data-id="TOK_OUT" data-label="data/processed_traditional/tokenized/
+*_tokenized.{jsonl,txt}
++ corpus_statistics.csv
++ tokenization_review.csv" data-shape="rectangle">
+  <rect x="270.51003750000007" y="1123.5" width="266.4729999999999" height="87.60000000000001" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="403.74653750000004" y="1167.3" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="403.74653750000004" dy="-20.8">data/processed_traditional/tokenized/</tspan><tspan x="403.74653750000004" dy="16.900000000000002">*_tokenized.{jsonl,txt}</tspan><tspan x="403.74653750000004" dy="16.900000000000002">+ corpus_statistics.csv</tspan><tspan x="403.74653750000004" dy="16.900000000000002">+ tokenization_review.csv</tspan></text>
+</g>
+<g class="node" data-id="EXT" data-label="Stage 2: 05_extract_traditional.py
+(reuses scripts/05_extract_targets.py)
+Token + char matching &amp; disambiguation" data-shape="rectangle">
+  <rect x="668.0561625" y="1259.1" width="273.8829999999999" height="70.7" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="804.9976624999999" y="1294.4499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="804.9976624999999" dy="-12.350000000000001">Stage 2: 05_extract_traditional.py</tspan><tspan x="804.9976624999999" dy="16.900000000000002">(reuses scripts/05_extract_targets.py)</tspan><tspan x="804.9976624999999" dy="16.900000000000002">Token + char matching &amp; disambiguation</tspan></text>
+</g>
+<g class="node" data-id="LEX" data-label="lexicon_traditional/food_lexicon.csv (84)
++ filtering_rules.json" data-shape="rectangle">
+  <rect x="581.0440625" y="1157.3" width="279.06999999999994" height="53.800000000000004" rx="0" ry="0" fill="#f4f4f4" stroke="#666666" stroke-width="0.75" />
+  <text x="720.5790625" y="1184.2" text-anchor="middle" font-size="13" font-weight="500" fill="#222"><tspan x="720.5790625" dy="-3.9000000000000012">lexicon_traditional/food_lexicon.csv (84)</tspan><tspan x="720.5790625" dy="16.900000000000002">+ filtering_rules.json</tspan></text>
+</g>
+<g class="node" data-id="SAMP" data-label="06_prepare_evaluation_traditional.py
+(reuses scripts/06_prepare_evaluation.py)
+Stratified blind sample (60/novel)" data-shape="rectangle">
+  <rect x="577.3571625" y="1377.8000000000002" width="296.854" height="70.7" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="725.7841625" y="1413.15" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="725.7841625" dy="-12.350000000000001">06_prepare_evaluation_traditional.py</tspan><tspan x="725.7841625" dy="16.900000000000002">(reuses scripts/06_prepare_evaluation.py)</tspan><tspan x="725.7841625" dy="16.900000000000002">Stratified blind sample (60/novel)</tspan></text>
+</g>
+<g class="node" data-id="EXT_OUT" data-label="output_traditional/
+target_candidates.csv
+target_occurrences.csv
+ambiguous_occurrences.csv
+candidate_lexicon_review.csv
+manual_evaluation_sample.csv
+automatic_predictions.csv" data-shape="rectangle">
+  <rect x="692.1386624999999" y="1496.5" width="225.718" height="138.3" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="804.9976624999999" y="1565.65" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="804.9976624999999" dy="-46.150000000000006">output_traditional/</tspan><tspan x="804.9976624999999" dy="16.900000000000002">target_candidates.csv</tspan><tspan x="804.9976624999999" dy="16.900000000000002">target_occurrences.csv</tspan><tspan x="804.9976624999999" dy="16.900000000000002">ambiguous_occurrences.csv</tspan><tspan x="804.9976624999999" dy="16.900000000000002">candidate_lexicon_review.csv</tspan><tspan x="804.9976624999999" dy="16.900000000000002">manual_evaluation_sample.csv</tspan><tspan x="804.9976624999999" dy="16.900000000000002">automatic_predictions.csv</tspan></text>
+</g>
+<g class="node" data-id="FREQ" data-label="Stage 3: 08_frequency_traditional.py
+(reuses scripts/08_frequency_analysis.py)
+NF per 10k lexical tokens, R/W ratios" data-shape="rectangle">
+  <rect x="500.6963964285714" y="2321.875" width="298.33599999999996" height="70.7" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="649.8643964285714" y="2357.225" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="649.8643964285714" dy="-12.350000000000001">Stage 3: 08_frequency_traditional.py</tspan><tspan x="649.8643964285714" dy="16.900000000000002">(reuses scripts/08_frequency_analysis.py)</tspan><tspan x="649.8643964285714" dy="16.900000000000002">NF per 10k lexical tokens, R/W ratios</tspan></text>
+</g>
+<g class="node" data-id="FREQ_OUT" data-label="output_traditional/
+frequency_by_{expression,seed,category}.csv
+rice_wheat_ratios.csv, lexical_composition.csv
+figures/fig1..3.{png,pdf}" data-shape="rectangle">
+  <rect x="488.84039642857147" y="2504.795" width="322.0479999999999" height="87.60000000000001" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="649.8643964285714" y="2548.5950000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="649.8643964285714" dy="-20.8">output_traditional/</tspan><tspan x="649.8643964285714" dy="16.900000000000002">frequency_by_{expression,seed,category}.csv</tspan><tspan x="649.8643964285714" dy="16.900000000000002">rice_wheat_ratios.csv, lexical_composition.csv</tspan><tspan x="649.8643964285714" dy="16.900000000000002">figures/fig1..3.{png,pdf}</tspan></text>
+</g>
+<g class="node" data-id="CTX" data-label="Stage 4: 09_contextual_traditional.py
+(reuses scripts/09_contextual_analysis.py)
+±5 token windows (sent/chap bounded),
+co-occurrence, PPMI (cell&gt;=3),
+cosine similarity &amp; KWIC extraction" data-shape="rectangle">
+  <rect x="851.4853964285714" y="2321.875" width="298.33599999999996" height="104.50000000000001" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="1000.6533964285715" y="2374.125" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="1000.6533964285715" dy="-29.250000000000004">Stage 4: 09_contextual_traditional.py</tspan><tspan x="1000.6533964285715" dy="16.900000000000002">(reuses scripts/09_contextual_analysis.py)</tspan><tspan x="1000.6533964285715" dy="16.900000000000002">±5 token windows (sent/chap bounded),</tspan><tspan x="1000.6533964285715" dy="16.900000000000002">co-occurrence, PPMI (cell&gt;=3),</tspan><tspan x="1000.6533964285715" dy="16.900000000000002">cosine similarity &amp; KWIC extraction</tspan></text>
+</g>
+<g class="node" data-id="SW" data-label="lexicon_traditional/context_stopwords.txt
+(193 shared grammatical stopwords)" data-shape="rectangle">
+  <rect x="939.1483964285715" y="2216.695" width="282.77499999999986" height="53.800000000000004" rx="0" ry="0" fill="#f4f4f4" stroke="#666666" stroke-width="0.75" />
+  <text x="1080.5358964285715" y="2243.5950000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#222"><tspan x="1080.5358964285715" dy="-3.9000000000000012">lexicon_traditional/context_stopwords.txt</tspan><tspan x="1080.5358964285715" dy="16.900000000000002">(193 shared grammatical stopwords)</tspan></text>
+</g>
+<g class="node" data-id="CTX_OUT" data-label="output_traditional/
+context_occurrences_w5.csv
+shared_context_vocabulary.csv
+cooccurrence_ &amp; ppmi_{seed,category}_w5.csv
+cosine_similarity_{rice,wheat,all}_w5.csv
+top_associations_{seed,category}.csv
+kwic_association_examples.csv
+figures/fig4..5.{png,pdf}" data-shape="rectangle">
+  <rect x="838.8883964285714" y="2470.9950000000003" width="323.53" height="155.20000000000002" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="1000.6533964285713" y="2548.5950000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="1000.6533964285713" dy="-54.60000000000001">output_traditional/</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">context_occurrences_w5.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">shared_context_vocabulary.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">cooccurrence_ &amp; ppmi_{seed,category}_w5.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">cosine_similarity_{rice,wheat,all}_w5.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">top_associations_{seed,category}.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">kwic_association_examples.csv</tspan><tspan x="1000.6533964285713" dy="16.900000000000002">figures/fig4..5.{png,pdf}</tspan></text>
+</g>
+<g class="node" data-id="EVAL" data-label="Stages 5-6: 10_evaluation_traditional.py
+(reuses scripts/10_evaluation_and_robustness.py)
+Precision/Recall/F1, error analysis,
+w=10 window robustness &amp; report tables" data-shape="rectangle">
+  <rect x="915.8788964285715" y="2756.795" width="341.3139999999999" height="87.60000000000001" rx="0" ry="0" fill="#eaf6f4" stroke="#2a9d8f" stroke-width="1.5px" />
+  <text x="1086.5358964285715" y="2800.5950000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="1086.5358964285715" dy="-20.8">Stages 5-6: 10_evaluation_traditional.py</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">(reuses scripts/10_evaluation_and_robustness.py)</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">Precision/Recall/F1, error analysis,</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">w=10 window robustness &amp; report tables</tspan></text>
+</g>
+<g class="node" data-id="EVAL_OUT" data-label="output_traditional/
+extraction_{evaluation,confusion_matrix,error_analysis}.csv
+cosine_similarity_{rice,wheat}_w10.csv
+context_window_robustness.csv
+top_association_overlap.csv
+kwic_qualitative_review.csv
+report_materials/table1..5.{csv,md}" data-shape="rectangle">
+  <rect x="886.9798964285715" y="2892.3950000000004" width="399.11199999999985" height="138.3" rx="0" ry="0" fill="#f3effa" stroke="#5e548e" stroke-width="1.5px" />
+  <text x="1086.5358964285715" y="2961.5450000000005" text-anchor="middle" font-size="13" font-weight="500" fill="#111"><tspan x="1086.5358964285715" dy="-46.150000000000006">output_traditional/</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">extraction_{evaluation,confusion_matrix,error_analysis}.csv</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">cosine_similarity_{rice,wheat}_w10.csv</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">context_window_robustness.csv</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">top_association_overlap.csv</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">kwic_qualitative_review.csv</tspan><tspan x="1086.5358964285715" dy="16.900000000000002">report_materials/table1..5.{csv,md}</tspan></text>
+</g>
+</svg>

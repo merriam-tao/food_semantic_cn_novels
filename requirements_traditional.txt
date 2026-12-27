@@ -1,0 +1,11 @@
+# CPU-only local Windows dependencies for the Traditional Chinese pipeline.
+# Note: opencc-python-reimplemented is intentionally NOT required.
+beautifulsoup4==4.14.3
+jieba==0.42.1
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.0.2
+requests==2.33.1
+scikit-learn==1.10.0
+scipy==1.18.1
+seaborn==0.13.2
