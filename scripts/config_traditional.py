@@ -27,7 +27,7 @@ TOKENIZED_DIR = PROCESSED_DIR / "tokenized"
 LEXICON_DIR = PROJECT_ROOT / "lexicon_traditional"
 OUTPUT_DIR = PROJECT_ROOT / "output_traditional"
 FIGURES_DIR = OUTPUT_DIR / "figures"
-REPORT_MATERIALS_DIR = OUTPUT_DIR / "report_materials"
+#REPORT_MATERIALS_DIR = OUTPUT_DIR / "report_materials"
 LOGS_DIR = PROJECT_ROOT / "logs_traditional"
 
 # ==============================================================================
