@@ -27,7 +27,6 @@ TOKENIZED_DIR = PROCESSED_DIR / "tokenized"
 LEXICON_DIR = PROJECT_ROOT / "lexicon_traditional"
 OUTPUT_DIR = PROJECT_ROOT / "output_traditional"
 FIGURES_DIR = OUTPUT_DIR / "figures"
-#REPORT_MATERIALS_DIR = OUTPUT_DIR / "report_materials"
 LOGS_DIR = PROJECT_ROOT / "logs_traditional"
 
 # ==============================================================================
@@ -191,9 +190,7 @@ def get_paths() -> dict[str, Path]:
         "normalized_dir": NORMALIZED_DIR,
         "tokenized_dir": TOKENIZED_DIR,
         "lexicon_dir": LEXICON_DIR,
-        "results_dir": OUTPUT_DIR,
-        "figures_dir": FIGURES_DIR,
-        "report_materials_dir": REPORT_MATERIALS_DIR,
+        "results_dir": OUTPUT_DIR，
         "logs_dir": LOGS_DIR,
         "metadata_csv": METADATA_CSV,
         "food_lexicon_csv": FOOD_LEXICON_CSV,
@@ -216,7 +213,6 @@ def ensure_output_directories() -> dict[str, Path]:
         "lexicon_dir",
         "output_dir",
         "figures_dir",
-        "report_materials_dir",
         "logs_dir",
     ):
         paths[key].mkdir(parents=True, exist_ok=True)
