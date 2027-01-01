@@ -1,0 +1,7 @@
+﻿category_row,novel_id,category,target_occurrences,vocab_size,total_shared_context_events,nonzero_raw_features,nonzero_ppmi_features,ppmi_sparsity,ppmi_l2_norm,is_zero_norm
+JPM_Rice,JPM,rice,283,353,1054,270,122,0.6544,10.0675,False
+JPM_Wheat,JPM,wheat,141,353,574,190,62,0.8244,11.5022,False
+RS_Rice,RS,rice,85,353,283,129,35,0.9008,14.4005,False
+RS_Wheat,RS,wheat,48,353,162,82,15,0.9575,9.882,False
+RLC_Rice,RLC,rice,92,353,270,121,30,0.915,10.1626,False
+RLC_Wheat,RLC,wheat,44,353,112,63,7,0.9802,7.7866,False

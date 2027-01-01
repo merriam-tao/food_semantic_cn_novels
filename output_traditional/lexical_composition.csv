@@ -1,0 +1,112 @@
+﻿novel_id,novel_title,category,distinct_expressions_in_category,category_total_count,rank_in_category,is_top10,expression,seed,raw_count,nf_per_10k,pct_of_category,seed_total_in_category,seed_pct_of_category
+JPM,Jin Ping Mei,rice,25,283,1,True,粥,粥,81,1.5319,28.62,82,28.98
+JPM,Jin Ping Mei,rice,25,283,2,True,米,米,69,1.3049,24.38,108,38.16
+JPM,Jin Ping Mei,rice,25,283,3,True,湯飯,飯,47,0.8889,16.61,93,32.86
+JPM,Jin Ping Mei,rice,25,283,4,True,茶飯,飯,29,0.5484,10.25,93,32.86
+JPM,Jin Ping Mei,rice,25,283,5,True,白米,米,11,0.208,3.89,108,38.16
+JPM,Jin Ping Mei,rice,25,283,6,True,羹飯,飯,10,0.1891,3.53,93,32.86
+JPM,Jin Ping Mei,rice,25,283,7,True,白米飯,米,4,0.0756,1.41,108,38.16
+JPM,Jin Ping Mei,rice,25,283,8,True,粳米粥,米,4,0.0756,1.41,108,38.16
+JPM,Jin Ping Mei,rice,25,283,9,True,柴米,米,3,0.0567,1.06,108,38.16
+JPM,Jin Ping Mei,rice,25,283,10,True,米鋪,米,3,0.0567,1.06,108,38.16
+JPM,Jin Ping Mei,rice,25,283,11,False,粳米,米,3,0.0567,1.06,108,38.16
+JPM,Jin Ping Mei,rice,25,283,12,False,討米,米,3,0.0567,1.06,108,38.16
+JPM,Jin Ping Mei,rice,25,283,13,False,水飯,飯,2,0.0378,0.71,93,32.86
+JPM,Jin Ping Mei,rice,25,283,14,False,煮飯,飯,2,0.0378,0.71,93,32.86
+JPM,Jin Ping Mei,rice,25,283,15,False,米飯,米,2,0.0378,0.71,108,38.16
+JPM,Jin Ping Mei,rice,25,283,16,False,一鍋粥,粥,1,0.0189,0.35,82,28.98
+JPM,Jin Ping Mei,rice,25,283,17,False,乾飯,飯,1,0.0189,0.35,93,32.86
+JPM,Jin Ping Mei,rice,25,283,18,False,家常飯,飯,1,0.0189,0.35,93,32.86
+JPM,Jin Ping Mei,rice,25,283,19,False,泡飯,飯,1,0.0189,0.35,93,32.86
+JPM,Jin Ping Mei,rice,25,283,20,False,炒米,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,rice,25,283,21,False,稻米飯,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,rice,25,283,22,False,米倉,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,rice,25,283,23,False,粳米飯,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,rice,25,283,24,False,糯米,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,rice,25,283,25,False,魚米之鄉,米,1,0.0189,0.35,108,38.16
+JPM,Jin Ping Mei,wheat,25,141,1,True,麵,麵,36,0.6808,25.53,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,2,True,炊餅,餅,27,0.5106,19.15,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,3,True,餡餅,餅,12,0.2269,8.51,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,4,True,壽麵,麵,10,0.1891,7.09,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,5,True,乳餅,餅,8,0.1513,5.67,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,6,True,燒餅,餅,8,0.1513,5.67,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,7,True,蒸餅,餅,8,0.1513,5.67,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,8,True,餅饊,餅,7,0.1324,4.96,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,9,True,饅頭,other_wheat,6,0.1135,4.26,8,5.67
+JPM,Jin Ping Mei,wheat,25,141,10,True,烙餅,餅,2,0.0378,1.42,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,11,False,糕餅,餅,2,0.0378,1.42,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,12,False,麩,other_wheat,2,0.0378,1.42,8,5.67
+JPM,Jin Ping Mei,wheat,25,141,13,False,大餅錠,餅,1,0.0189,0.71,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,14,False,春餅,餅,1,0.0189,0.71,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,15,False,炒麵,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,16,False,畫餅,餅,1,0.0189,0.71,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,17,False,碗麵,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,18,False,菽麥不知,麥,1,0.0189,0.71,1,0.71
+JPM,Jin Ping Mei,wheat,25,141,19,False,過水麵,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,20,False,酥餅,餅,1,0.0189,0.71,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,21,False,鬆餅,餅,1,0.0189,0.71,79,56.03
+JPM,Jin Ping Mei,wheat,25,141,22,False,麵店,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,23,False,麵糊,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,24,False,麵食,麵,1,0.0189,0.71,53,37.59
+JPM,Jin Ping Mei,wheat,25,141,25,False,麵餅,麵,1,0.0189,0.71,53,37.59
+RS,The Scholars,rice,17,85,1,True,米,米,41,2.0944,48.24,68,80.0
+RS,The Scholars,rice,17,85,2,True,柴米,米,9,0.4598,10.59,68,80.0
+RS,The Scholars,rice,17,85,3,True,粥,粥,6,0.3065,7.06,7,8.24
+RS,The Scholars,rice,17,85,4,True,米店,米,5,0.2554,5.88,68,80.0
+RS,The Scholars,rice,17,85,5,True,炒米,米,4,0.2043,4.71,68,80.0
+RS,The Scholars,rice,17,85,6,True,煮飯,飯,3,0.1533,3.53,10,11.76
+RS,The Scholars,rice,17,85,7,True,租米,米,3,0.1533,3.53,68,80.0
+RS,The Scholars,rice,17,85,8,True,菜飯,飯,3,0.1533,3.53,10,11.76
+RS,The Scholars,rice,17,85,9,True,帶飯,飯,2,0.1022,2.35,10,11.76
+RS,The Scholars,rice,17,85,10,True,糯米,米,2,0.1022,2.35,68,80.0
+RS,The Scholars,rice,17,85,11,False,家常飯,飯,1,0.0511,1.18,10,11.76
+RS,The Scholars,rice,17,85,12,False,柴米油鹽,米,1,0.0511,1.18,68,80.0
+RS,The Scholars,rice,17,85,13,False,江米巷,米,1,0.0511,1.18,68,80.0
+RS,The Scholars,rice,17,85,14,False,白米飯,米,1,0.0511,1.18,68,80.0
+RS,The Scholars,rice,17,85,15,False,白粥,粥,1,0.0511,1.18,7,8.24
+RS,The Scholars,rice,17,85,16,False,米湯,米,1,0.0511,1.18,68,80.0
+RS,The Scholars,rice,17,85,17,False,茶飯,飯,1,0.0511,1.18,10,11.76
+RS,The Scholars,wheat,14,48,1,True,麵,麵,14,0.7152,29.17,29,60.42
+RS,The Scholars,wheat,14,48,2,True,饅頭,other_wheat,9,0.4598,18.75,9,18.75
+RS,The Scholars,wheat,14,48,3,True,燒餅,餅,7,0.3576,14.58,9,18.75
+RS,The Scholars,wheat,14,48,4,True,麵店,麵,5,0.2554,10.42,29,60.42
+RS,The Scholars,wheat,14,48,5,True,麵筋,麵,3,0.1533,6.25,29,60.42
+RS,The Scholars,wheat,14,48,6,True,碗麵,麵,2,0.1022,4.17,29,60.42
+RS,The Scholars,wheat,14,48,7,True,打麥場,麥,1,0.0511,2.08,1,2.08
+RS,The Scholars,wheat,14,48,8,True,月餅,餅,1,0.0511,2.08,9,18.75
+RS,The Scholars,wheat,14,48,9,True,牛肉麵,麵,1,0.0511,2.08,29,60.42
+RS,The Scholars,wheat,14,48,10,True,薄餅,餅,1,0.0511,2.08,9,18.75
+RS,The Scholars,wheat,14,48,11,False,麵條,麵,1,0.0511,2.08,29,60.42
+RS,The Scholars,wheat,14,48,12,False,麵碗,麵,1,0.0511,2.08,29,60.42
+RS,The Scholars,wheat,14,48,13,False,麵粉,麵,1,0.0511,2.08,29,60.42
+RS,The Scholars,wheat,14,48,14,False,麵餅,麵,1,0.0511,2.08,29,60.42
+RLC,Dream of the Red Chamber,rice,21,92,1,True,米,米,32,0.6258,34.78,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,2,True,粥,粥,25,0.4889,27.17,32,34.78
+RLC,Dream of the Red Chamber,rice,21,92,3,True,茶飯,飯,9,0.176,9.78,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,4,True,燕窩粥,粥,4,0.0782,4.35,32,34.78
+RLC,Dream of the Red Chamber,rice,21,92,5,True,稀飯,飯,3,0.0587,3.26,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,6,True,粳米,米,2,0.0391,2.17,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,7,True,粳米飯,米,2,0.0391,2.17,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,8,True,菜飯,飯,2,0.0391,2.17,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,9,True,噴飯,飯,1,0.0196,1.09,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,10,True,柴米,米,1,0.0196,1.09,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,11,False,泡飯,飯,1,0.0196,1.09,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,12,False,湯飯,飯,1,0.0196,1.09,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,13,False,煮粥,粥,1,0.0196,1.09,32,34.78
+RLC,Dream of the Red Chamber,rice,21,92,14,False,白米飯,米,1,0.0196,1.09,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,15,False,白飯,飯,1,0.0196,1.09,19,20.65
+RLC,Dream of the Red Chamber,rice,21,92,16,False,稻米粥,米,1,0.0196,1.09,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,17,False,米湯,米,1,0.0196,1.09,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,18,False,米粥,粥,1,0.0196,1.09,32,34.78
+RLC,Dream of the Red Chamber,rice,21,92,19,False,粳米粥,米,1,0.0196,1.09,41,44.57
+RLC,Dream of the Red Chamber,rice,21,92,20,False,臘八粥,粥,1,0.0196,1.09,32,34.78
+RLC,Dream of the Red Chamber,rice,21,92,21,False,飯粒,飯,1,0.0196,1.09,19,20.65
+RLC,Dream of the Red Chamber,wheat,9,44,1,True,饅頭,other_wheat,14,0.2738,31.82,17,38.64
+RLC,Dream of the Red Chamber,wheat,9,44,2,True,麵,麵,13,0.2542,29.55,18,40.91
+RLC,Dream of the Red Chamber,wheat,9,44,3,True,月餅,餅,6,0.1173,13.64,9,20.45
+RLC,Dream of the Red Chamber,wheat,9,44,4,True,餑餑,other_wheat,3,0.0587,6.82,17,38.64
+RLC,Dream of the Red Chamber,wheat,9,44,5,True,燒餅,餅,2,0.0391,4.55,9,20.45
+RLC,Dream of the Red Chamber,wheat,9,44,6,True,麵筋,麵,2,0.0391,4.55,18,40.91
+RLC,Dream of the Red Chamber,wheat,9,44,7,True,麵茶,麵,2,0.0391,4.55,18,40.91
+RLC,Dream of the Red Chamber,wheat,9,44,8,True,餅餡,餅,1,0.0196,2.27,9,20.45
+RLC,Dream of the Red Chamber,wheat,9,44,9,True,麵條,麵,1,0.0196,2.27,18,40.91

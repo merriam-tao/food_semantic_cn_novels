@@ -1,0 +1,22 @@
+﻿novel_id,novel_title,seed,category,raw_count,total_lexical_tokens,nf_per_10k
+JPM,Jin Ping Mei,米,rice,108,528769,2.0425
+JPM,Jin Ping Mei,飯,rice,93,528769,1.7588
+JPM,Jin Ping Mei,粥,rice,82,528769,1.5508
+JPM,Jin Ping Mei,麥,wheat,1,528769,0.0189
+JPM,Jin Ping Mei,麵,wheat,53,528769,1.0023
+JPM,Jin Ping Mei,餅,wheat,79,528769,1.494
+JPM,Jin Ping Mei,other_wheat,wheat,8,528769,0.1513
+RS,The Scholars,米,rice,68,195758,3.4737
+RS,The Scholars,飯,rice,10,195758,0.5108
+RS,The Scholars,粥,rice,7,195758,0.3576
+RS,The Scholars,麥,wheat,1,195758,0.0511
+RS,The Scholars,麵,wheat,29,195758,1.4814
+RS,The Scholars,餅,wheat,9,195758,0.4598
+RS,The Scholars,other_wheat,wheat,9,195758,0.4598
+RLC,Dream of the Red Chamber,米,rice,41,511377,0.8018
+RLC,Dream of the Red Chamber,飯,rice,19,511377,0.3715
+RLC,Dream of the Red Chamber,粥,rice,32,511377,0.6258
+RLC,Dream of the Red Chamber,麥,wheat,0,511377,0.0
+RLC,Dream of the Red Chamber,麵,wheat,18,511377,0.352
+RLC,Dream of the Red Chamber,餅,wheat,9,511377,0.176
+RLC,Dream of the Red Chamber,other_wheat,wheat,17,511377,0.3324

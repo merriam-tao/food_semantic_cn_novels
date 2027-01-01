@@ -1,0 +1,7 @@
+﻿error_category,unweighted_count,unweighted_pct_of_sample,weighted_pool_estimate,weighted_pct_of_pool,binary_fp_count,binary_fn_count,representative_id,representative_novel,representative_target,representative_predicted,representative_human,representative_sentence_original
+generic_meal_or_measure_boundary,16,8.89,1007.6,18.49,0,0,JPM_000028,JPM,下飯,non_target,ambiguous,那婦人又早齊齊整整，安排下飯，三口兒同喫了飯。
+non_target_rule_false_negative,14,7.78,839.8,15.41,0,14,JPM_000452,JPM,米醋,non_target,valid_rice,你老米醋——挨著做。
+conservative_ambiguous_or_missing_lexicon_entry,29,16.11,477.4,8.76,0,29,JPM_000102,JPM,麥,ambiguous,valid_wheat,鄆哥道：「我前日要糴些麥稃，一地裏沒糴處，人都道你屋裏有。」
+unspecified_grain_or_non_food_ambiguous,8,4.44,111.4,2.04,0,0,JPM_000607,JPM,米,ambiguous,non_target,正說著，迎春從上邊拏下一盤子燒鵝肉，一碟玉米面玫瑰菓餡蒸餅兒與奶子吃，看見便道：「賊囚，你在這裏笑甚麼，不在上邊看酒？」
+generic_meal_or_ambiguous_fp,6,3.33,49.65,0.91,6,0,JPM_001610,JPM,湯飯,valid_rice,ambiguous,不一時，安放桌席端正，就是大盤大碗，湯飯點心，一齊拏上來，都是光祿烹炮羙味，極品無加。
+non_food_or_metaphorical_fp,1,0.56,20.55,0.38,1,0,JPM_001660,JPM,粥,valid_rice,non_target,長老爨一鍋荳粥吃了，過得一宿。

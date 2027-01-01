@@ -1,0 +1,22 @@
+﻿novel_id,novel_title,seed,category,total_candidates,accepted_count,ambiguous_count,rejected_non_target_count,ambiguous_proportion_of_candidates,ambiguous_pct_of_candidates,accepted_nf_per_10k,ambiguous_nf_per_10k,exploratory_accepted_plus_ambiguous_count,exploratory_accepted_plus_ambiguous_nf_per_10k
+JPM,Jin Ping Mei,米,rice,133,108,8,17,0.0602,6.02,2.0425,0.1513,116,2.1938
+JPM,Jin Ping Mei,飯,rice,670,93,577,0,0.8612,86.12,1.7588,10.9121,670,12.6709
+JPM,Jin Ping Mei,粥,rice,84,82,2,0,0.0238,2.38,1.5508,0.0378,84,1.5886
+JPM,Jin Ping Mei,麥,wheat,5,1,4,0,0.8,80.0,0.0189,0.0756,5,0.0946
+JPM,Jin Ping Mei,麵,wheat,54,53,0,1,0.0,0.0,1.0023,0.0,53,1.0023
+JPM,Jin Ping Mei,餅,wheat,137,79,51,7,0.3723,37.23,1.494,0.9645,130,2.4585
+JPM,Jin Ping Mei,ALL_SEEDS,all,2645,424,760,1461,0.2873,28.73,8.0186,14.373,1184,22.3916
+RS,The Scholars,米,rice,71,68,3,0,0.0423,4.23,3.4737,0.1533,71,3.6269
+RS,The Scholars,飯,rice,299,10,289,0,0.9666,96.66,0.5108,14.7631,299,15.274
+RS,The Scholars,粥,rice,8,7,1,0,0.125,12.5,0.3576,0.0511,8,0.4087
+RS,The Scholars,麥,wheat,1,1,0,0,0.0,0.0,0.0511,0.0,1,0.0511
+RS,The Scholars,麵,wheat,30,29,0,1,0.0,0.0,1.4814,0.0,29,1.4814
+RS,The Scholars,餅,wheat,19,9,9,1,0.4737,47.37,0.4598,0.4598,18,0.9195
+RS,The Scholars,ALL_SEEDS,all,871,133,328,410,0.3766,37.66,6.7941,16.7554,461,23.5495
+RLC,Dream of the Red Chamber,米,rice,48,41,5,2,0.1042,10.42,0.8018,0.0978,46,0.8995
+RLC,Dream of the Red Chamber,飯,rice,464,19,445,0,0.9591,95.91,0.3715,8.702,464,9.0735
+RLC,Dream of the Red Chamber,粥,rice,34,32,2,0,0.0588,5.88,0.6258,0.0391,34,0.6649
+RLC,Dream of the Red Chamber,麥,wheat,2,0,1,1,0.5,50.0,0.0,0.0196,1,0.0196
+RLC,Dream of the Red Chamber,麵,wheat,19,18,1,0,0.0526,5.26,0.352,0.0196,19,0.3715
+RLC,Dream of the Red Chamber,餅,wheat,16,9,4,3,0.25,25.0,0.176,0.0782,13,0.2542
+RLC,Dream of the Red Chamber,ALL_SEEDS,all,2198,136,545,1517,0.248,24.8,2.6595,10.6575,681,13.317

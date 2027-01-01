@@ -1,0 +1,235 @@
+﻿novel_id,novel_title,expression,seed,category,raw_count,total_lexical_tokens,nf_per_10k
+JPM,Jin Ping Mei,柴米,米,rice,3,528769,0.0567
+RS,The Scholars,柴米,米,rice,9,195758,0.4598
+RLC,Dream of the Red Chamber,柴米,米,rice,1,511377,0.0196
+JPM,Jin Ping Mei,柴米油鹽,米,rice,0,528769,0.0
+RS,The Scholars,柴米油鹽,米,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,柴米油鹽,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,江米巷,米,rice,0,528769,0.0
+RS,The Scholars,江米巷,米,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,江米巷,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,炒米,米,rice,1,528769,0.0189
+RS,The Scholars,炒米,米,rice,4,195758,0.2043
+RLC,Dream of the Red Chamber,炒米,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,白米,米,rice,11,528769,0.208
+RS,The Scholars,白米,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,白米,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,白米飯,米,rice,4,528769,0.0756
+RS,The Scholars,白米飯,米,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,白米飯,米,rice,1,511377,0.0196
+JPM,Jin Ping Mei,租米,米,rice,0,528769,0.0
+RS,The Scholars,租米,米,rice,3,195758,0.1533
+RLC,Dream of the Red Chamber,租米,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,稻米粥,米,rice,0,528769,0.0
+RS,The Scholars,稻米粥,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,稻米粥,米,rice,1,511377,0.0196
+JPM,Jin Ping Mei,稻米飯,米,rice,1,528769,0.0189
+RS,The Scholars,稻米飯,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,稻米飯,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,米,米,rice,69,528769,1.3049
+RS,The Scholars,米,米,rice,41,195758,2.0944
+RLC,Dream of the Red Chamber,米,米,rice,32,511377,0.6258
+JPM,Jin Ping Mei,米倉,米,rice,1,528769,0.0189
+RS,The Scholars,米倉,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,米倉,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,米店,米,rice,0,528769,0.0
+RS,The Scholars,米店,米,rice,5,195758,0.2554
+RLC,Dream of the Red Chamber,米店,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,米湯,米,rice,0,528769,0.0
+RS,The Scholars,米湯,米,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,米湯,米,rice,1,511377,0.0196
+JPM,Jin Ping Mei,米鋪,米,rice,3,528769,0.0567
+RS,The Scholars,米鋪,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,米鋪,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,米飯,米,rice,2,528769,0.0378
+RS,The Scholars,米飯,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,米飯,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,粳米,米,rice,3,528769,0.0567
+RS,The Scholars,粳米,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,粳米,米,rice,2,511377,0.0391
+JPM,Jin Ping Mei,粳米粥,米,rice,4,528769,0.0756
+RS,The Scholars,粳米粥,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,粳米粥,米,rice,1,511377,0.0196
+JPM,Jin Ping Mei,粳米飯,米,rice,1,528769,0.0189
+RS,The Scholars,粳米飯,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,粳米飯,米,rice,2,511377,0.0391
+JPM,Jin Ping Mei,糯米,米,rice,1,528769,0.0189
+RS,The Scholars,糯米,米,rice,2,195758,0.1022
+RLC,Dream of the Red Chamber,糯米,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,討米,米,rice,3,528769,0.0567
+RS,The Scholars,討米,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,討米,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,魚米之鄉,米,rice,1,528769,0.0189
+RS,The Scholars,魚米之鄉,米,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,魚米之鄉,米,rice,0,511377,0.0
+JPM,Jin Ping Mei,一鍋粥,粥,rice,1,528769,0.0189
+RS,The Scholars,一鍋粥,粥,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,一鍋粥,粥,rice,0,511377,0.0
+JPM,Jin Ping Mei,煮粥,粥,rice,0,528769,0.0
+RS,The Scholars,煮粥,粥,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,煮粥,粥,rice,1,511377,0.0196
+JPM,Jin Ping Mei,燕窩粥,粥,rice,0,528769,0.0
+RS,The Scholars,燕窩粥,粥,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,燕窩粥,粥,rice,4,511377,0.0782
+JPM,Jin Ping Mei,白粥,粥,rice,0,528769,0.0
+RS,The Scholars,白粥,粥,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,白粥,粥,rice,0,511377,0.0
+JPM,Jin Ping Mei,米粥,粥,rice,0,528769,0.0
+RS,The Scholars,米粥,粥,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,米粥,粥,rice,1,511377,0.0196
+JPM,Jin Ping Mei,粥,粥,rice,81,528769,1.5319
+RS,The Scholars,粥,粥,rice,6,195758,0.3065
+RLC,Dream of the Red Chamber,粥,粥,rice,25,511377,0.4889
+JPM,Jin Ping Mei,臘八粥,粥,rice,0,528769,0.0
+RS,The Scholars,臘八粥,粥,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,臘八粥,粥,rice,1,511377,0.0196
+JPM,Jin Ping Mei,乾飯,飯,rice,1,528769,0.0189
+RS,The Scholars,乾飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,乾飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,噴飯,飯,rice,0,528769,0.0
+RS,The Scholars,噴飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,噴飯,飯,rice,1,511377,0.0196
+JPM,Jin Ping Mei,家常飯,飯,rice,1,528769,0.0189
+RS,The Scholars,家常飯,飯,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,家常飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,帶飯,飯,rice,0,528769,0.0
+RS,The Scholars,帶飯,飯,rice,2,195758,0.1022
+RLC,Dream of the Red Chamber,帶飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,水飯,飯,rice,2,528769,0.0378
+RS,The Scholars,水飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,水飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,泡飯,飯,rice,1,528769,0.0189
+RS,The Scholars,泡飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,泡飯,飯,rice,1,511377,0.0196
+JPM,Jin Ping Mei,湯飯,飯,rice,47,528769,0.8889
+RS,The Scholars,湯飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,湯飯,飯,rice,1,511377,0.0196
+JPM,Jin Ping Mei,煮飯,飯,rice,2,528769,0.0378
+RS,The Scholars,煮飯,飯,rice,3,195758,0.1533
+RLC,Dream of the Red Chamber,煮飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,白飯,飯,rice,0,528769,0.0
+RS,The Scholars,白飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,白飯,飯,rice,1,511377,0.0196
+JPM,Jin Ping Mei,稀飯,飯,rice,0,528769,0.0
+RS,The Scholars,稀飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,稀飯,飯,rice,3,511377,0.0587
+JPM,Jin Ping Mei,羹飯,飯,rice,10,528769,0.1891
+RS,The Scholars,羹飯,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,羹飯,飯,rice,0,511377,0.0
+JPM,Jin Ping Mei,茶飯,飯,rice,29,528769,0.5484
+RS,The Scholars,茶飯,飯,rice,1,195758,0.0511
+RLC,Dream of the Red Chamber,茶飯,飯,rice,9,511377,0.176
+JPM,Jin Ping Mei,菜飯,飯,rice,0,528769,0.0
+RS,The Scholars,菜飯,飯,rice,3,195758,0.1533
+RLC,Dream of the Red Chamber,菜飯,飯,rice,2,511377,0.0391
+JPM,Jin Ping Mei,飯粒,飯,rice,0,528769,0.0
+RS,The Scholars,飯粒,飯,rice,0,195758,0.0
+RLC,Dream of the Red Chamber,飯粒,飯,rice,1,511377,0.0196
+JPM,Jin Ping Mei,餑餑,other_wheat,wheat,0,528769,0.0
+RS,The Scholars,餑餑,other_wheat,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,餑餑,other_wheat,wheat,3,511377,0.0587
+JPM,Jin Ping Mei,饅頭,other_wheat,wheat,6,528769,0.1135
+RS,The Scholars,饅頭,other_wheat,wheat,9,195758,0.4598
+RLC,Dream of the Red Chamber,饅頭,other_wheat,wheat,14,511377,0.2738
+JPM,Jin Ping Mei,麩,other_wheat,wheat,2,528769,0.0378
+RS,The Scholars,麩,other_wheat,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,麩,other_wheat,wheat,0,511377,0.0
+JPM,Jin Ping Mei,乳餅,餅,wheat,8,528769,0.1513
+RS,The Scholars,乳餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,乳餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,大餅錠,餅,wheat,1,528769,0.0189
+RS,The Scholars,大餅錠,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,大餅錠,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,春餅,餅,wheat,1,528769,0.0189
+RS,The Scholars,春餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,春餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,月餅,餅,wheat,0,528769,0.0
+RS,The Scholars,月餅,餅,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,月餅,餅,wheat,6,511377,0.1173
+JPM,Jin Ping Mei,炊餅,餅,wheat,27,528769,0.5106
+RS,The Scholars,炊餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,炊餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,烙餅,餅,wheat,2,528769,0.0378
+RS,The Scholars,烙餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,烙餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,燒餅,餅,wheat,8,528769,0.1513
+RS,The Scholars,燒餅,餅,wheat,7,195758,0.3576
+RLC,Dream of the Red Chamber,燒餅,餅,wheat,2,511377,0.0391
+JPM,Jin Ping Mei,畫餅,餅,wheat,1,528769,0.0189
+RS,The Scholars,畫餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,畫餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,糕餅,餅,wheat,2,528769,0.0378
+RS,The Scholars,糕餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,糕餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,蒸餅,餅,wheat,8,528769,0.1513
+RS,The Scholars,蒸餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,蒸餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,薄餅,餅,wheat,0,528769,0.0
+RS,The Scholars,薄餅,餅,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,薄餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,酥餅,餅,wheat,1,528769,0.0189
+RS,The Scholars,酥餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,酥餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,餅餡,餅,wheat,0,528769,0.0
+RS,The Scholars,餅餡,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,餅餡,餅,wheat,1,511377,0.0196
+JPM,Jin Ping Mei,餅饊,餅,wheat,7,528769,0.1324
+RS,The Scholars,餅饊,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,餅饊,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,餡餅,餅,wheat,12,528769,0.2269
+RS,The Scholars,餡餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,餡餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,鬆餅,餅,wheat,1,528769,0.0189
+RS,The Scholars,鬆餅,餅,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,鬆餅,餅,wheat,0,511377,0.0
+JPM,Jin Ping Mei,打麥場,麥,wheat,0,528769,0.0
+RS,The Scholars,打麥場,麥,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,打麥場,麥,wheat,0,511377,0.0
+JPM,Jin Ping Mei,菽麥不知,麥,wheat,1,528769,0.0189
+RS,The Scholars,菽麥不知,麥,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,菽麥不知,麥,wheat,0,511377,0.0
+JPM,Jin Ping Mei,壽麵,麵,wheat,10,528769,0.1891
+RS,The Scholars,壽麵,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,壽麵,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,炒麵,麵,wheat,1,528769,0.0189
+RS,The Scholars,炒麵,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,炒麵,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,牛肉麵,麵,wheat,0,528769,0.0
+RS,The Scholars,牛肉麵,麵,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,牛肉麵,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,碗麵,麵,wheat,1,528769,0.0189
+RS,The Scholars,碗麵,麵,wheat,2,195758,0.1022
+RLC,Dream of the Red Chamber,碗麵,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,過水麵,麵,wheat,1,528769,0.0189
+RS,The Scholars,過水麵,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,過水麵,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵,麵,wheat,36,528769,0.6808
+RS,The Scholars,麵,麵,wheat,14,195758,0.7152
+RLC,Dream of the Red Chamber,麵,麵,wheat,13,511377,0.2542
+JPM,Jin Ping Mei,麵店,麵,wheat,1,528769,0.0189
+RS,The Scholars,麵店,麵,wheat,5,195758,0.2554
+RLC,Dream of the Red Chamber,麵店,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵條,麵,wheat,0,528769,0.0
+RS,The Scholars,麵條,麵,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,麵條,麵,wheat,1,511377,0.0196
+JPM,Jin Ping Mei,麵碗,麵,wheat,0,528769,0.0
+RS,The Scholars,麵碗,麵,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,麵碗,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵筋,麵,wheat,0,528769,0.0
+RS,The Scholars,麵筋,麵,wheat,3,195758,0.1533
+RLC,Dream of the Red Chamber,麵筋,麵,wheat,2,511377,0.0391
+JPM,Jin Ping Mei,麵粉,麵,wheat,0,528769,0.0
+RS,The Scholars,麵粉,麵,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,麵粉,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵糊,麵,wheat,1,528769,0.0189
+RS,The Scholars,麵糊,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,麵糊,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵茶,麵,wheat,0,528769,0.0
+RS,The Scholars,麵茶,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,麵茶,麵,wheat,2,511377,0.0391
+JPM,Jin Ping Mei,麵食,麵,wheat,1,528769,0.0189
+RS,The Scholars,麵食,麵,wheat,0,195758,0.0
+RLC,Dream of the Red Chamber,麵食,麵,wheat,0,511377,0.0
+JPM,Jin Ping Mei,麵餅,麵,wheat,1,528769,0.0189
+RS,The Scholars,麵餅,麵,wheat,1,195758,0.0511
+RLC,Dream of the Red Chamber,麵餅,麵,wheat,0,511377,0.0

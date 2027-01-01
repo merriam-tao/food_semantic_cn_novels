@@ -1,0 +1,7 @@
+﻿category,pair,sim_w5,sim_w10_full_vocab,abs_diff_w5_vs_w10_full,sim_w10_common_vocab,abs_diff_w5_vs_w10_common,vocab_w5_size,vocab_w10_size,common_vocab_size,most_similar_w5,most_similar_w10,most_similar_changed,least_similar_w5,least_similar_w10,least_similar_changed
+rice,JPM_Rice vs RS_Rice,0.0015,0.0037,0.0022,0.0044,0.0029,353,583,353,RS_Rice vs RLC_Rice,RS_Rice vs RLC_Rice,False,JPM_Rice vs RS_Rice,JPM_Rice vs RS_Rice,False
+rice,JPM_Rice vs RLC_Rice,0.0135,0.022,0.0085,0.0352,0.0217,353,583,353,RS_Rice vs RLC_Rice,RS_Rice vs RLC_Rice,False,JPM_Rice vs RS_Rice,JPM_Rice vs RS_Rice,False
+rice,RS_Rice vs RLC_Rice,0.0498,0.0301,0.0197,0.0502,0.0004,353,583,353,RS_Rice vs RLC_Rice,RS_Rice vs RLC_Rice,False,JPM_Rice vs RS_Rice,JPM_Rice vs RS_Rice,False
+wheat,JPM_Wheat vs RS_Wheat,0.051,0.0315,0.0195,0.043,0.008,353,583,353,RS_Wheat vs RLC_Wheat,JPM_Wheat vs RS_Wheat,True,JPM_Wheat vs RLC_Wheat,JPM_Wheat vs RLC_Wheat,False
+wheat,JPM_Wheat vs RLC_Wheat,0.0155,0.0054,0.0101,0.0102,0.0053,353,583,353,RS_Wheat vs RLC_Wheat,JPM_Wheat vs RS_Wheat,True,JPM_Wheat vs RLC_Wheat,JPM_Wheat vs RLC_Wheat,False
+wheat,RS_Wheat vs RLC_Wheat,0.0782,0.0259,0.0523,0.0488,0.0294,353,583,353,RS_Wheat vs RLC_Wheat,JPM_Wheat vs RS_Wheat,True,JPM_Wheat vs RLC_Wheat,JPM_Wheat vs RLC_Wheat,False
