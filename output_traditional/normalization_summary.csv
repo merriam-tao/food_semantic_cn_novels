@@ -1,0 +1,4 @@
+novel_id,unicode_normalization,opencc_enabled,variant_mapping_enabled,approved_mappings_applied,chapters_processed,cleaned_char_count,normalized_char_count,length_change,changed_character_occurrences,unique_conversion_pairs,unresolved_variant_occurrences,unique_unresolved_characters,chapters_with_non_1to1_alignment
+JPM,NFC,false,false,0,100,860896,860896,0,0,0,1931,45,none
+RS,NFC,false,false,0,55,323850,323850,0,0,0,836,3,none
+RLC,NFC,false,false,0,120,851411,851411,0,0,0,2,2,none

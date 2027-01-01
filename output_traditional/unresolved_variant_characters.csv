@@ -1,0 +1,51 @@
+novel_id,character,unicode_codepoint,unicode_name,category,frequency,example_context,suggested_target,review_status
+JPM,囬,U+56EC,CJK UNIFIED IDEOGRAPH-56EC,unapproved_variant_map (historical_variant_candidate),1338,  明月滿營天似水，那堪囬首別虞姬。」  那漢王劉,回,pending_manual_review
+JPM,菓,U+83D3,CJK UNIFIED IDEOGRAPH-83D3,unapproved_variant_map (historical_variant_candidate),251,未了，只見武大買了些肉菜菓餅歸來，放在廚下。走上樓,果,pending_manual_review
+JPM,喫,U+55AB,CJK UNIFIED IDEOGRAPH-55AB,unapproved_variant_map (variant_character_mapping),101,呵呵大笑。就在路旁酒店內喫了幾碗酒。壯著膽，橫拖著,吃,pending_manual_review
+JPM,羙,U+7F99,CJK UNIFIED IDEOGRAPH-7F99,unapproved_variant_map (historical_variant_candidate),95,至房中，遂收用了。正是：羙玉無瑕，一朝損壞。珍珠何,美,pending_manual_review
+JPM,𢵞,U+22D5E,CJK UNIFIED IDEOGRAPH-22D5E,cjk_extension_b_or_higher,34,西門慶：「達達，你休只顧𢵞打到幾時？只怕和尚來聽見,,pending_manual_review
+JPM,𠳹,U+20CF9,CJK UNIFIED IDEOGRAPH-20CF9,cjk_extension_b_or_higher,10,走，打著倒腿的，只是一味𠳹酒。著緊處卻是錐扎也不動,,pending_manual_review
+JPM,𧜽,U+2773D,CJK UNIFIED IDEOGRAPH-2773D,cjk_extension_b_or_higher,9,子，見他身底下穿著玉色絹𧜽兒，𧜽兒帶上露出錦香囊葫,,pending_manual_review
+JPM,砲,U+7832,CJK UNIFIED IDEOGRAPH-7832,unapproved_variant_map (historical_variant_candidate),7,如岩傾。  臂腕落時墜飛砲，爪牙撾處幾泥坑。  拳,炮,pending_manual_review
+JPM,𢫓,U+22AD3,CJK UNIFIED IDEOGRAPH-22AD3,cjk_extension_b_or_higher,7,致不來？就掉了造化了。」𢫓了個嘴兒，教春梅：「拏寬,,pending_manual_review
+JPM,𥱧,U+25C67,CJK UNIFIED IDEOGRAPH-25C67,cjk_extension_b_or_higher,6,個粉頭，兩個妓女，琵琶箏𥱧，在席前彈唱。端的說不盡,,pending_manual_review
+JPM,𢺞,U+22E9E,CJK UNIFIED IDEOGRAPH-22E9E,cjk_extension_b_or_higher,5,恁和他合氣，說俺娘兒兩個𢺞攔你在這屋裏；只當吃人罵,,pending_manual_review
+JPM,𥑮,U+2546E,CJK UNIFIED IDEOGRAPH-2546E,cjk_extension_b_or_higher,5,紅彩漆綽屑；周圍二十板，𥑮炭乳口泥牆。當先一座門樓,,pending_manual_review
+JPM,𤆑,U+24191,CJK UNIFIED IDEOGRAPH-24191,cjk_extension_b_or_higher,5,小菜、兩碗稀爛下飯、一碗𤆑肉粉湯、兩碗白米飯。希大,,pending_manual_review
+JPM,麪,U+9EAA,CJK UNIFIED IDEOGRAPH-9EAA,unapproved_variant_map (variant_character_mapping),4,一捻捻楊柳腰兒，軟濃濃白麪臍肚兒，窄多多尖趫腳兒，,麵,pending_manual_review
+JPM,𩫻,U+29AFB,CJK UNIFIED IDEOGRAPH-29AFB,cjk_extension_b_or_higher,4,六，做牽頭的老狗肉，直我𩫻䯲！」那婆子大怒，揪住鄆,,pending_manual_review
+JPM,𤍤,U+24364,CJK UNIFIED IDEOGRAPH-24364,cjk_extension_b_or_higher,4,的且拉著經濟，問姑夫要炮𤍤放。這經濟恐怕打攪了事，,,pending_manual_review
+JPM,𢱉,U+22C49,CJK UNIFIED IDEOGRAPH-22C49,cjk_extension_b_or_higher,4,道：「我娘害肚裏痛，屋裏𢱉著哩！便來也。」月娘道：,,pending_manual_review
+JPM,,U+E851,UNKNOWN,private_use_area_char,4,奶這裡接我去，教我纔收拾了來。若好時，怎的不與,,pending_manual_review
+JPM,𢌞,U+2231E,CJK UNIFIED IDEOGRAPH-2231E,cjk_extension_b_or_higher,3,紅綿紙兒包著一方紅綾織錦𢌞紋汗巾兒，聞了聞，噴鼻香,,pending_manual_review
+JPM,𦞂,U+26782,CJK UNIFIED IDEOGRAPH-26782,cjk_extension_b_or_higher,2,說沒麥稃，怎的棧得你恁肥𦞂𦞂的，便顛倒提起你來也不,,pending_manual_review
+JPM,𣯶,U+23BF6,CJK UNIFIED IDEOGRAPH-23BF6,cjk_extension_b_or_higher,2,點點胭脂赤。兩兩乳鶯啼，𣯶𣯶梧竹齊。微微風動幔，颯,,pending_manual_review
+JPM,𨇽,U+281FD,CJK UNIFIED IDEOGRAPH-281FD,cjk_extension_b_or_higher,2,望上瞧，通擠匝不開，都壓𨇽𨇽兒，須臾，哄圍了一圈人,,pending_manual_review
+JPM,𥦗,U+25997,CJK UNIFIED IDEOGRAPH-25997,cjk_extension_b_or_higher,2,了手腳，教小廝平安兒撬開𥦗戶鑽進去，見婦人穿著隨身,,pending_manual_review
+JPM,𥐙,U+25419,CJK UNIFIED IDEOGRAPH-25419,cjk_extension_b_or_higher,2,皮鼓催，蹕蹕礡礡槍對劍；𥐙𥐙【石曰羽】【石曰羽】弄,,pending_manual_review
+JPM,,U+E850,UNKNOWN,private_use_area_char,2,這裡接我去，教我纔收拾了來。若好時，怎的不與你,,pending_manual_review
+JPM,𨴃,U+28D03,CJK UNIFIED IDEOGRAPH-28D03,cjk_extension_b_or_higher,2,，無法可處。初時李瓶兒還𨴃著梳頭洗臉，還自己下炕,,pending_manual_review
+JPM,𩍐,U+29350,CJK UNIFIED IDEOGRAPH-29350,cjk_extension_b_or_higher,2,，都騎著寶鞍駿馬，玉勒金𩍐，都是官家親隨、掌案、書,,pending_manual_review
+JPM,𪂾,U+2A0BE,CJK UNIFIED IDEOGRAPH-2A0BE,cjk_extension_b_or_higher,2,占為妻子；五短身材，兩個𪂾𪂾胎眼兒，今年也是屬兔的,,pending_manual_review
+JPM,湏,U+6E4F,CJK UNIFIED IDEOGRAPH-6E4F,unapproved_variant_map (historical_variant_candidate),1,终日在情色中做活計一節。湏而「丈夫隻手把吳鈎」，吳,須,pending_manual_review
+JPM,𤝽,U+2477D,CJK UNIFIED IDEOGRAPH-2477D,cjk_extension_b_or_higher,1,是人也，神也？端的喫了㺀𤝽心、豹子肝、獅子腿，膽倒,,pending_manual_review
+JPM,𨓦,U+284E6,CJK UNIFIED IDEOGRAPH-284E6,cjk_extension_b_or_higher,1,，即日離了清河縣上路，迤𨓦往孟州大道而行，正遇著中,,pending_manual_review
+JPM,牀,U+7240,CJK UNIFIED IDEOGRAPH-7240,historical_or_variant_watchlist,1,竊韓香。有詩為證：  東牀嬌婿實堪憐，況遇青春美少,,pending_manual_review
+JPM,𨃓,U+280D3,CJK UNIFIED IDEOGRAPH-280D3,cjk_extension_b_or_higher,1,；我搊你去，倒把我一隻腳𨃓在雪裏，把人的鞋也䠕泥了,,pending_manual_review
+JPM,筭,U+7B6D,CJK UNIFIED IDEOGRAPH-7B6D,historical_or_variant_watchlist,1,奴才淫婦臉打的脹豬，也不筭。俺們閒的聲喚在這裏，你,,pending_manual_review
+JPM,𤓎,U+244CE,CJK UNIFIED IDEOGRAPH-244CE,cjk_extension_b_or_higher,1,畫童兒，娘上邊要熱酒，快𤓎酒上來！賊囚根子，一個也,,pending_manual_review
+JPM,𣭈,U+23B48,CJK UNIFIED IDEOGRAPH-23B48,cjk_extension_b_or_higher,1,行貨子進去，罷了，淫婦的𣭈心子癢到骨髓裏去了！可憐,,pending_manual_review
+JPM,𨮸,U+28BB8,CJK UNIFIED IDEOGRAPH-28BB8,cjk_extension_b_or_higher,1, 這書僮把銀子拏到鋪子，𨮸下一兩五錢來，教買了一壇,,pending_manual_review
+JPM,𣬿,U+23B3F,CJK UNIFIED IDEOGRAPH-23B3F,cjk_extension_b_or_higher,1,婿，彼此騰倒著做！你便圖𣬿他那屎屁股門子，奴才左右,,pending_manual_review
+JPM,𦨻,U+26A3B,CJK UNIFIED IDEOGRAPH-26A3B,cjk_extension_b_or_higher,1,吳𦨻輕舸更遲遲，別酒重斟惜解,,pending_manual_review
+JPM,𤓌,U+244CC,CJK UNIFIED IDEOGRAPH-244CC,cjk_extension_b_or_higher,1,糟蹄子觔、一碟鹹鷄、一碟𤓌鷄蛋、一碟炒的荳芽菜拌海,,pending_manual_review
+JPM,𢳥,U+22CE5,CJK UNIFIED IDEOGRAPH-22CE5,cjk_extension_b_or_higher,1,，百般搏弄，那話越發堅硬𢳥崛起來，裂瓜頭凹眼圓睜，,,pending_manual_review
+JPM,𠷺,U+20DFA,CJK UNIFIED IDEOGRAPH-20DFA,cjk_extension_b_or_higher,1,法衣，這赤巴巴沒廉恥的，𠷺嘍嘍的臭涎唾，也不知倒了,,pending_manual_review
+JPM,𥑖,U+25456,CJK UNIFIED IDEOGRAPH-25456,cjk_extension_b_or_higher,1,』我就隨跟了去，他還嘴裡𥑖裡剝剌的。教我一頓捲罵。,,pending_manual_review
+JPM,𤦪,U+249AA,CJK UNIFIED IDEOGRAPH-249AA,cjk_extension_b_or_higher,1,慣司空。禁鼓龍銅，簷馬玎𤦪，鄰鷄唱畫角終。玉漏滴咽,,pending_manual_review
+JPM,𣐝,U+2341D,CJK UNIFIED IDEOGRAPH-2341D,cjk_extension_b_or_higher,1,般。兩個酥胸相貼，玉股交𣐝，臉兒廝搵，嗚咂其舌。婦,,pending_manual_review
+RS,喫,U+55AB,CJK UNIFIED IDEOGRAPH-55AB,unapproved_variant_map (variant_character_mapping),830,他幾錢銀子，你又有現成飯喫，只在明日就要去了。」王,吃,pending_manual_review
+RS,砲,U+7832,CJK UNIFIED IDEOGRAPH-7832,unapproved_variant_map (historical_variant_candidate),5,口山上發脈，一個墩，一個砲；一個墩，一個砲；一個墩,炮,pending_manual_review
+RS,𩭀,U+29B40,CJK UNIFIED IDEOGRAPH-29B40,cjk_extension_b_or_higher,1,髮，還不曾梳完，那烏雲䰀𩭀，半截垂在地下，說道：恭,,pending_manual_review
+RLC,祕,U+7955,CJK UNIFIED IDEOGRAPH-7955,historical_or_variant_watchlist,1,元豐五年四月眉山蘇軾見於祕府」一行小字。妙玉斟了一,,pending_manual_review
+RLC,,U+E192,UNKNOWN,private_use_area_char,1,一唬非同小可，瞪著眼說道：「什麼事？」那小廝道：,,pending_manual_review
