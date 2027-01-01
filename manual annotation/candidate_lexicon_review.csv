@@ -1,0 +1,140 @@
+candidate_word,original_variants,seed,frequency,novels,in_userdict,in_food_lexicon,representative_contexts,proposed_category,notes
+飯,飯,飯,502,"JPM,RLC,RS",false,false,婦人在家，別無事幹，一日三餐喫了飯，打扮光鮮，只在門前簾兒下站著，常把眉目嘲人，雙睛傳意。 || 武松梳洗裹幘，出門去縣裏畫卯，婦人道：「叔叔畫了卯，早些來家喫飯，休去別處喫了。」 || 那婦人又早齊齊整整，安排下飯，三口兒同喫了飯。,rice,pending_manual_review_do_not_auto_add
+吃飯,吃飯,飯,202,"JPM,RLC",false,false,如今身邊枉自有三五七口人吃飯，都不管事。」 || 婦人正在房中打發武大吃飯，聽見叫門，問迎兒：「是誰？」 || 現一日常有二三十染的吃飯，都是這位娘子主張整理。,rice,pending_manual_review_do_not_auto_add
+吃了飯,吃了飯,飯,93,"JPM,RLC",false,false,一力攛掇武大吃了飯，挑擔出去了。 || 須臾，大盤大碗吃了飯。 || 到次日，西門慶起身，婦人打發他吃了飯出門，騎馬逕到院裏。,rice,pending_manual_review_do_not_auto_add
+酒飯,酒飯,飯,80,"JPM,RLC,RS",true,false,不多時，武大安排酒飯，管待武松。 || 我見他大雪裏歸來，好意安排些酒飯與他喫，他見前後沒人，便把言語來調戲我。 || 婦人安排酒飯，與薛嫂兒正吃著，只見他姑娘家使了小廝安童，盒子裏挎著鄉裏來的四塊黃米麵棗兒糕、兩塊糖、十幾個艾窩窩，就來問：「曾受了那人家插定不曾？,rice,pending_manual_review_do_not_auto_add
+餅,餅,餅,66,"JPM,RLC,RS",false,false,西門慶嘲問了一囬，向袖中取出銀穿心、金裹面，盛著香茶木樨餅兒來，用舌尖遞送與婦人，兩個相摟相抱，如蛇吐信子一般，嗚咂有聲。 || 利市花紅頭上帶，喜筵餅錠袖中撐。 || 衣服頭面、四季袍兒、羹菓茶餅、布絹紬綿，約有二十餘擔。,wheat,pending_manual_review_do_not_auto_add
+麵,麵,麵,64,"JPM,RLC,RS",false,false,王婆道：「他家賣的拖煎河漏子、軟巴子肉、翻包著菜肉匾食、餃窩窩、蛤蜊麵，熱盪溫和大辣酥。」 || 那婦人縫到日中，王婆安排些酒食請他，又下了一筯麵與那婦人吃。 || 春梅道：「你問他，我去時還在廚房裏雌著，等他慢條廝禮兒纔和麵兒。,wheat,pending_manual_review_do_not_auto_add
+晚飯,晚飯,飯,64,"JPM,RLC,RS",false,false,那婦人便安排晚飯與他吃了，當晚無話。 || 兩個又笑了一囬，打發他吃了晚飯，夫婦收拾歇下。 || 奶子也就在炕上吃了晚飯，沒待下來又丟放他在那裏！」,rice,pending_manual_review_do_not_auto_add
+早飯,早飯,飯,57,"JPM,RLC,RS",false,false,那婦人便道：「奴等了一早晨，叔叔怎的不歸來喫早飯？」 || 且說武大吃了早飯，挑著擔兒自出去了。 || 第三日早飯後，王婆只張武大出去了，便走過來後門首，叫道：「娘子，老身大膽！」,rice,pending_manual_review_do_not_auto_add
+下飯,下飯,飯,56,"JPM,RLC",false,false,那婦人又早齊齊整整，安排下飯，三口兒同喫了飯。 || 土兵擺上酒來，熱下飯，一齊拏上來。 || 一面吩咐丫鬟，從新房中放桌兒，都是留下伺候西門慶的整下飯菜蔬、細巧菓仁，擺了一張桌子。,rice,pending_manual_review_do_not_auto_add
+湯飯,湯飯,飯,48,"JPM,RLC",true,false,西門慶聽了，拏了些點心湯飯與玳安吃了，就要起身。 || 不一時，吳大舅吃了第二道湯飯，走進後邊來見月娘。 || 西門慶那日在家，沒往那去，月娘吩咐玉簫：「房中另放桌兒，打發酒菜湯飯點心你爹吃。」,rice,pending_manual_review_do_not_auto_add
+茶飯,茶飯,飯,39,"JPM,RLC,RS",true,false,到家茶飯懶吃，做事沒入腳處。 || 第三個姓謝，名希大，字子純，亦是幫閒勤兒，會一手好琵琶，每日無營運，專在院中吃些風流茶飯； || 金蓮自從頭髮剪下之後，覺意心中不快，每日房門不出，茶飯慵餐。,rice,pending_manual_review_do_not_auto_add
+飯後,飯後,飯,35,"JPM,RLC,RS",false,false,婦人道：「既是這等說，奴明日飯後過來。」 || 次日飯後，武大挑擔兒出去了，王婆便踅過來相請。 || 次日飯後，武大只做三兩扇炊餅安在擔兒上，這婦人一心只想著西門慶，那裏來理會武大的做多做少。,rice,pending_manual_review_do_not_auto_add
+飯時,飯時,飯,34,"JPM,RLC,RS",false,false,原來婦人和西門慶狂了半夜，約睡至飯時，還不起來。 || 約有兩頓飯時，婦人已是把桌兒放了，白不見拏來。 || 臨去包了三錢藥錢，另外又秤了五錢，教買紙紮信物，明日早飯時叫劉瞎來燒神紙。,rice,pending_manual_review_do_not_auto_add
+炊餅,炊餅,餅,27,JPM,true,false,且說武大終日挑擔子出去街上，賣炊餅度日。 || 張宅家下人見他本分，常看顧他，照顧他炊餅。 || 若武大沒本錢做炊餅，大戶私與他銀兩：與他做本錢。,wheat,pending_manual_review_do_not_auto_add
+飯食,飯食,飯,21,"JPM,RLC,RS",false,false,每日飯食，誰人整理？」 || 替他替換了衣裳，安排飯食與他吃。 || 西門慶滿心歡喜，吩咐家中小廝：「鋪蓋、飯食，一般都不與他送進去。,rice,pending_manual_review_do_not_auto_add
+飯店,飯店,飯,17,"JPM,RS",false,false,引他到一個飯店樓上，武二叫過賣：「造兩份飯來。」 || 那日沒有便船，只得到飯店權宿。 || 走進飯店，見裏面點著燈，先有一個客人坐在一張桌子上，面前擺了一本書，在那裏靜靜的看。,rice,pending_manual_review_do_not_auto_add
+燒餅,燒餅,餅,17,"JPM,RLC,RS",true,false,西門慶差玳安擡了許多酒肉燒餅來，與他家犒勞匠人。 || 西門慶吩咐賁四，先把擡轎子的每人一碗酒，四個燒餅，一盤子熟肉。 || 你這麗春院拏燒餅砌著門不成？,wheat,pending_manual_review_do_not_auto_add
+做飯,做飯,飯,14,"JPM,RS",false,false,武松道：「武二新充了都頭，逐日答應上司，別處住不方便，胡亂在縣前尋了個下處，每日撥兩個土兵服事做飯。」 || 婦人道：「叔叔何不搬來家裏住，省的在縣前土兵服事，做飯腌臢。 || 那平安兒走到廚房下，那日該來保妻惠祥，惠祥道：「怪囚，我這裏使著手做飯，你問後邊要兩鍾茶出去就是了，巴巴來問我要茶！」,rice,pending_manual_review_do_not_auto_add
+柴米,柴米,米,13,"JPM,RLC,RS",false,false,遞與屈姥姥三兩銀子，教買柴米。 || 以後日間供其柴米，納其房錢。 || 各窠窩刮刷將來，替張勝出包錢，包定雪娥柴米來。,rice,pending_manual_review_do_not_auto_add
+餡餅,餡餅,餅,12,JPM,true,false,婦人道：「你既沒吃甚麼，叫春梅揀妝裏拏我吃的那蒸酥菓餡餅兒來，與你姐夫吃。」 || 又向床閣板上方盒中拏菓餡餅與西門慶吃，恐怕他肚中飢餓。 || 次日，買了盒菓餡餅兒、一副豚蹄、兩隻燒鴨、兩瓶酒、一雙女鞋，教保兒挑著盒擔，絕早坐轎子先來，要拜月娘做乾娘，他做乾女兒。,wheat,pending_manual_review_do_not_auto_add
+羹飯,羹飯,飯,10,JPM,true,false,樓上把武大靈牌丟在一邊，用一張白紙蒙著，羹飯也不瞅睬。 || 又買了些菓品、點心、香燭、冥紙、金銀錠之類，歸到哥哥家，從新安設武大郎靈位，安排羹飯。 || 武二哭罷，將這羹飯酒餚，和土兵迎兒吃了。,rice,pending_manual_review_do_not_auto_add
+壽麵,壽麵,麵,10,JPM,true,false,西門慶這裏，先一日差小廝玳安，送了四盤羹菜、兩盤壽桃、一罈酒、一盤壽麵、一套織金重絹衣服，寫吳月娘名字：「西門吳氏斂衽拜」，送與李瓶兒做生日。 || 吩咐迎春：「教老馮廚下看壽麵點心下飯，拏一壺酒，與玳安吃。」 || 且說西門慶走到前邊，劉太監差了家人送了一壇內酒、一牽羊、兩疋金緞、一盤壽桃、一盤壽麵、四樣嘉餚，一者祝壽，二者來賀。,wheat,pending_manual_review_do_not_auto_add
+一頓飯,一頓飯,飯,9,"JPM,RLC,RS",false,false,月娘因陳經濟搬來居住，一向管工辛苦，不曾安排一頓飯兒酬勞他酬勞，向孟玉樓李嬌兒說道：「待要管，又說我多攬事。 || 月娘於是吩咐廚下，安排了一桌酒餚點心，午間請經濟進來吃一頓飯。 || 咱後日起身，離城十里，尋個處所，預備一頓飯，那裏接見罷。」,rice,pending_manual_review_do_not_auto_add
+午飯,午飯,飯,9,"JPM,RLC,RS",false,false,西門慶家中吃了午飯，理了些事務，往夏提刑家飲酒。 || 何千戶又早伺候午飯等候。 || 不一時，房中收拾乾淨，婦人請西門慶房中坐的，問：「爹用了午飯不曾？」,rice,pending_manual_review_do_not_auto_add
+便飯,便飯,飯,9,"JPM,RLC,RS",false,false,先擺在家裡，吃了便飯，然後到郊園上去頑耍。」 || 西門慶道：「請寬坐，再奉一茶，還要便飯點心。」 || 我這敝教，酒席沒有甚麼喫得，只這幾樣小菜，權且用個便飯。,rice,pending_manual_review_do_not_auto_add
+頓飯,頓飯,飯,8,"JPM,RLC",false,false,當下這隻猛虎，被武松沒頓飯之間，一頓拳腳，打的動不得了。 || 當下絆在坐架上，使了水銀，那消頓飯之間，睜磨的耀眼爭光。 || 有頓飯工夫方回來，問這門子，門子道：「四家皆連絡有親，一損俱損，一榮俱榮。,rice,pending_manual_review_do_not_auto_add
+討飯,討飯,飯,8,"JPM,RLC,RS",false,false,武二道：「兄弟，既然如此，討飯來吃。」 || 老媽道：『米囤也曬了，那討飯來？』 || 走在垂楊樹下自縊，驚動天上太白李金星，教他尋茶討飯，隨緣度日。,rice,pending_manual_review_do_not_auto_add
+乳餅,乳餅,餅,8,JPM,true,false,只見迎春後邊拏將來四小碟甜醬瓜茄，細巧菜蔬，一甌燉爛鴿子鶵兒，一甌黃韭乳餅，並醋燒白菜，一碟火燻肉，一碟紅糟鰣魚，兩銀鑲甌兒白生生軟香稻粳米飯兒，兩雙牙筯。 || 就是四個鹹食，十樣小菜兒，四碗燉爛下飯：一碗蹄子，一碗鴿子雛兒，一碗春不老蒸乳餅，一碗餛飩鷄兒。 || 次日，只見觀音庵王姑子挎著一盒兒粳米、二十塊大乳餅、一小盒兒十香瓜茄來看。,wheat,pending_manual_review_do_not_auto_add
+蒸餅,蒸餅,餅,8,JPM,true,false,西門慶又在桌上拏了一碟鼓蓬蓬白麵蒸餅、一碗韭菜酸筍蛤蜊湯、一盤子肥肥的大片水晶鵝、一碟香噴噴曬乾的巴子肉、一碟子柳蒸的勒鮝魚、一碟奶罐子酪酥伴的鴿子雛兒，用盤子托著與李銘。 || 正說著，迎春從上邊拏下一盤子燒鵝肉，一碟玉米面玫瑰菓餡蒸餅兒與奶子吃，看見便道：「賊囚，你在這裏笑甚麼，不在上邊看酒？」 || 登時四盤四碗拏來，桌上擺了許多嗄飯，吃不了，又是兩大盤玉米麵鵝油蒸餅兒堆集滿滿的。,wheat,pending_manual_review_do_not_auto_add
+碗飯,碗飯,飯,8,"JPM,RLC,RS",false,false,說道：「像這大官兒，不枉了與他碗飯吃。 || 那韓二道：「自從你爹娘上東京，我沒營生過日，把房兒賣了，在這裡挑河做夫子，每日覓碗飯吃。 || 衙門裏的差人，因妹丈有碗飯喫，他們做事，只揀有頭髮的抓，若說不管他，就更要的人緊了。,rice,pending_manual_review_do_not_auto_add
+吃過飯,吃過飯,飯,8,RLC,false,false,這裏賈珍同一家子的弟兄子侄吃過飯，方大家散了。 || 一時吃過飯，寶玉一則怕賈母惦記，二則也想著黛玉，忙忙的要茶漱口。 || 說著，便仰頭向窗外道：「寶姐姐，吃過飯叫鶯兒來，煩他打幾根絛子，可得閑兒？」,rice,pending_manual_review_do_not_auto_add
+餅饊,餅饊,餅,7,JPM,true,false,自從武松搬來哥家裏住，取些銀子出來與武大，教買餅饊茶菓，請那兩邊鄰舍。 || 每桌四十碟，都是各樣茶菓甜食，羙口菜蔬，蒸酥點心，細巧油酥餅饊之類。 || 月娘見他擡了八盤餅饊，三牲湯飯來祭奠，連忙討了一疋整絹孝裙與他。,wheat,pending_manual_review_do_not_auto_add
+夜飯,夜飯,飯,7,"JPM,RS",false,false,奶子動也不得動，停會兒，我也待換他起來吃夜飯淨手哩。」 || 便叫小玉泡茶，討夜飯來吃了。 || 那劉婆在李瓶兒房裡，走進來到月娘房裡坐了，月娘留他吃了夜飯。,rice,pending_manual_review_do_not_auto_add
+月餅,月餅,餅,7,"RLC,RS",true,false,又料理場食：月餅、蜜橙糕、蓮米、圓眼肉、人參、炒米、醬瓜、生薑、板鴨。 || 次日起來，就有人回：「西瓜月餅都全了，只待分派送人。」 || 賈母又道：「你昨日送來的月餅好；,wheat,pending_manual_review_do_not_auto_add
+飯碗,飯碗,飯,6,"JPM,RLC,RS",false,false,行吃著飯，丟下飯碗，往外不迭。 || 這趙裁正在家中吃飯，聽的西門慶宅中叫，連忙丟下飯碗，帶著剪尺就走。 || 慌的奶子丟下飯碗，摟抱在懷，只顧唾噦，與他收驚。,rice,pending_manual_review_do_not_auto_add
+要飯,要飯,飯,6,"JPM,RLC",false,false,賁四嫂道：「他爹門外頭來了，要飯吃。 || 王六兒笑道：「怪油嘴兒，要飯吃，休要惡了火頭！ || 因為搭夥計在外，被人坑陷了資本，著了氣來家，問他要飯吃，他不曾做下飯，委被小的踢了兩腳。,rice,pending_manual_review_do_not_auto_add
+白米飯,白米飯,米,6,"JPM,RLC,RS",true,false,不一時，搽抹桌兒乾淨，就是春盤小菜、兩碗稀爛下飯、一碗𤆑肉粉湯、兩碗白米飯。 || 伯爵面前是一盞上新白米飯兒，西門慶面前是一甌兒香噴噴軟稻粳米粥兒。 || 不一時，拏了一方盒菜蔬：一碗燒豬頭，一碗燉爛牛肉，一碗熬鷄，一碗煎煿鮮魚，和白米飯四碗；,rice,pending_manual_review_do_not_auto_add
+麵店,麵店,麵,6,"JPM,RS",true,false,也不尋房子，也不做買賣，把那五百文錢，每日只在酒店麵店以了其事； || 馬二先生沒有錢買了喫，喉嚨裏嚥唾沫，只得走進一個麵店，十六個錢喫了一碗麵。 || 街上酒樓、麵店都有，還有幾個簇新的書店。,wheat,pending_manual_review_do_not_auto_add
+麥,麥,麥,5,"JPM,RLC",false,false,鄆哥道：「我前日要糴些麥稃，一地裏沒糴處，人都道你屋裏有。」 || 武大道：「我屋裏並不養鵝鴨，那裏有這麥稃。」 || 鄆哥道：「你說沒麥稃，怎的棧得你恁肥𦞂𦞂的，便顛倒提起你來也不妨，煮你在鍋裏也沒氣。」,wheat,pending_manual_review_do_not_auto_add
+小米,小米,米,5,JPM,false,false,我不說你罷，漢子有一拏小米數兒！ || 不可計數有一拏小米數兒，甚麼事兒不知道！ || 金蓮於是叫過來安兒來：「你對春梅說，把昨日你姥姥捎來的新小米兒量二升，就拏兩個醬瓜茄出來，與他媽媽兒吃。」,rice,pending_manual_review_do_not_auto_add
+蝦米,蝦米,米,5,"JPM,RLC",false,false,一面放了四碟乾菜，其餘幾碟都是鴨蛋、蝦米、熟鮓、鹹魚、豬頭肉、乾板腸兒之類。 || 無非是鴨臘蝦米海味燒骨禿之類。 || 吃酒的菜蔬：海蜇、荳芽菜、魚鮓、蝦米之類。,rice,pending_manual_review_do_not_auto_add
+中飯,中飯,飯,5,"JPM,RS",false,false,一班共二十四人，也曉得天魔舞、霓裳舞、觀音舞，凡老爺早膳、中飯、夜燕，都是奏的。 || 玳安道：「從早上吃來，卻不曾吃中飯。」 || 唐二棒椎道：「姚老五，昨日在這裏喫中飯的麼？,rice,pending_manual_review_do_not_auto_add
+煮飯,煮飯,飯,5,"JPM,RS",true,false,看看紅日西沉，東鄰西舍，一個個燒湯煮飯，一個個上榻關門。 || 來家吃了飯，早時沈姨夫差大官沈定拏帖兒送了個後生來，在緞子鋪煮飯做火頭，名喚劉包。 || 去的時候，他也不叫人掃掃，還說煮飯的米，剩下兩升，叫小廝背了回去。,rice,pending_manual_review_do_not_auto_add
+飯桌,飯桌,飯,5,"JPM,RLC",false,false,不一時，丫鬟收拾飯桌下去。 || 慌的西門慶令擡開飯桌，連忙穿衣冠帶，迎接出來。 || 就有大觀園中媳婦捧了飯盒來，侍書、素雲早已抬過一張小飯桌來，平兒也忙著上菜。,rice,pending_manual_review_do_not_auto_add
+菜飯,菜飯,飯,5,"RLC,RS",true,false,我老漢每日兩餐小菜飯是不少的，每日早上，還折兩個錢與你買點心喫。 || 老人家每日小菜飯，想也難過。 || 平常每日就是小菜飯，初二、十六，跟著店裏喫『牙祭肉』。,rice,pending_manual_review_do_not_auto_add
+麵筋,麵筋,麵,5,"RLC,RS",true,false,俺前日聽見說，荀家抄了些麵筋、豆腐乾送在庵裏，又送了幾回饅頭、火燒。 || 老和尚煮了一頓粥，打了一二十斤酒，買些麵筋、豆腐乾、青菜之類到菴，央及一個鄰居燒鍋。 || 走堂的搬上飯來，一碗炒麵筋，一碗膾腐皮，三人喫著。,wheat,pending_manual_review_do_not_auto_add
+吃晚飯,吃晚飯,飯,5,RLC,false,false,寶玉道：「好妹妹，等我下學再吃晚飯。 || 正說著，鳳姐便命人來請劉姥姥吃晚飯，賈母又將自己的菜揀了幾樣，命人送過去給劉姥姥吃。 || 這裏鬥了半日牌，吃晚飯才罷。,rice,pending_manual_review_do_not_auto_add
+飯錢,飯錢,飯,4,"JPM,RS",false,false,武二還了飯錢，兩個下樓來。 || 鄭老爹飯錢一個也不問他要。 || 船錢，飯錢都無。」,rice,pending_manual_review_do_not_auto_add
+白麵,白麵,麵,4,JPM,true,false,西門慶又在桌上拏了一碟鼓蓬蓬白麵蒸餅、一碗韭菜酸筍蛤蜊湯、一盤子肥肥的大片水晶鵝、一碟香噴噴曬乾的巴子肉、一碟子柳蒸的勒鮝魚、一碟奶罐子酪酥伴的鴿子雛兒，用盤子托著與李銘。 || 西門慶見粉頭脫了衣裳，肌膚纖細，牝淨無毛，猶如白麵蒸餅一般，柔嫩可愛。 || 又教來興兒宰了半口豬，半腔羊，四十斤白麵，一包白米，一罈酒，兩腿火熏，兩隻鵝，十隻鷄，柴炭兒，又並許多油鹽醬醋之類，與何千戶送下程。,wheat,pending_manual_review_do_not_auto_add
+送飯,送飯,飯,4,JPM,false,false,惠蓮不信，使小廝來安兒送飯進監去，囬來問他，也是這般說：「哥見官一下兒也沒打，一兩日來家，教嫂子在家安心。」 || 小廝一般的替他送飯，到外邊眾人都吃了。 || 這些人慌了，等的家下人來送飯，捎信出去，教各人父兄使錢，上下尋人情。,rice,pending_manual_review_do_not_auto_add
+香餅,香餅,餅,4,"JPM,RLC",true,false,西門慶吐舌頭，那小郎口裏噙看鳳香餅兒，遞與他。 || 西門慶把他摟在懷裡，用白綾袖子兜著他粉項，搵著他香腮，他便一手拏著銅絲火籠兒，內燒著沉速香餅兒，將袖口籠著熏爇身上，便道：「我說與爹，休教一人知道。 || 又用舌尖噙鳳香餅密送入他口中，又用纖手掀起西門慶藕合緞𧜽子，看見他白綾褲子。,wheat,pending_manual_review_do_not_auto_add
+茶飯無心,茶飯無心,飯,4,RLC,false,false,因此忙得鳳姐茶飯無心，坐臥不寧。 || 又捨不得杜詩，又讀兩首：如此茶飯無心，坐臥不定。 || 至次日見了鴛鴦，自是臉上一紅一白，百般過不去，心內懷著鬼胎，茶飯無心，起坐恍惚。,rice,pending_manual_review_do_not_auto_add
+粳米飯,粳米飯,米,3,"JPM,RLC",true,false,只見迎春後邊拏將來四小碟甜醬瓜茄，細巧菜蔬，一甌燉爛鴿子鶵兒，一甌黃韭乳餅，並醋燒白菜，一碟火燻肉，一碟紅糟鰣魚，兩銀鑲甌兒白生生軟香稻粳米飯兒，兩雙牙筯。 || 我也吃不慣那個麵條子，早起也沒好生吃，才剛餓了，我已告訴了柳嫂子，先給我做一碗湯，盛半碗粳米飯，送到我這裏，吃了就完事。 || 春燕接著揭開看時，裏面是一碗蝦丸雞皮湯，又是一碗酒釀清蒸鴨子，一碟腌的胭脂鵝脯，還有一碟四個奶油松瓤卷酥，並一大碗熱騰騰碧瑩瑩綠畦香稻粳米飯。,rice,pending_manual_review_do_not_auto_add
+三茶六飯,三茶六飯,飯,3,"JPM,RLC",false,false,每日三茶六飯，管待李銘，一月與他五兩銀子。 || 休說一日三茶六飯兒扶持著。」 || 你妹妹，我也親身接了來家，生怕老太太和太太生氣，也不敢回，現在三茶六飯，金奴銀婢的住在園裏。,rice,pending_manual_review_do_not_auto_add
+討米,討米,米,3,JPM,true,false,常言俗語說得好，借米下得鍋，討米下不的鍋。 || 自古世間打牆板兒翻上下，討米卻做管倉人！ || 常言：討米倒做了倉官，說不的了！,rice,pending_manual_review_do_not_auto_add
+米糧,米糧,米,3,"JPM,RLC",true,false,去年東門外一個高貴大莊屯人家，老兒六十歲，現居著祖父的前程，手裏無碑記的銀子，可是說的牛馬成羣，米糧無數； || 那秦顯家的好容易等了這個空子鑽了來，只興頭了上半天，在廚房內正亂著收傢伙、米糧、煤炭等物。 || 且說賈政帶了幾個在京請的幕友，曉行夜宿，一日到了本省，見過上司，即到任拜印受事，便查盤各屬州縣米糧倉庫。,rice,pending_manual_review_do_not_auto_add
+盛飯,盛飯,飯,3,"JPM,RLC",true,false,教他盛飯來你吃。」 || 西門慶吩咐春梅，把肉鮓打上幾個鷄旦，加上酸筍、韭菜，和上一大碗香噴噴餛飩湯來，放下桌兒擺下，一面盛飯來，又烤了一盒菓餡餅兒。 || 賈璉此時不好意思，只是訕笑道：「你們別胡說了，快盛飯來吃，還要到珍大爺那邊去商量事呢。」,rice,pending_manual_review_do_not_auto_add
+碗麵,碗麵,麵,3,"JPM,RS",true,false,然後拏上三碗麵來，各人自取澆鹵，傾上蒜醋。 || 馬二先生沒有錢買了喫，喉嚨裏嚥唾沫，只得走進一個麵店，十六個錢喫了一碗麵。 || 正說著，小廝捧上五碗麵。,wheat,pending_manual_review_do_not_auto_add
+熬粥,熬粥,粥,3,"JPM,RLC",true,false,西門慶只在屋裡廝守著月娘，禁張丫頭連忙熬粥兒。 || 一面吩咐雪娥快熬粥，一面走來金蓮房中看視。 || 這兩條口袋是你昨日裝瓜果子的，如今這一個裏頭裝了兩斗御田綆米，熬粥是難得的；,rice,pending_manual_review_do_not_auto_add
+米鋪,米鋪,米,3,JPM,true,false,這任道士將常住裡多餘錢糧，都令手下徒弟在馬頭上開設錢米鋪，賣將銀子來，積攢私囊。 || 歸到廟中便臉紅，任道士問他何處吃酒來，經濟只說：「在米鋪和夥計暢飲三盃解辛苦來。」 || 這裡拏了經濟，任道士廟中還尚不知，只說他晚夕米鋪中上宿未囬。,rice,pending_manual_review_do_not_auto_add
+混飯吃,混飯吃,飯,3,RLC,false,false,賈珍笑道：「他原不是那等混飯吃久慣行醫的人，因為馮紫英我們相好，他好容易求了他來的。 || 這屋裏單你一個人惦記著他，我們都是白閑著，混飯吃的！」 || 更可笑的是八股文章，拿它誆功名混飯吃也罷了，還要說代聖賢立言。,rice,pending_manual_review_do_not_auto_add
+稀飯,稀飯,飯,3,RLC,true,false,那湯雖好，就只不對稀飯。」 || 晴雯笑道：「已經好了，還不給兩樣清淡菜吃，這稀飯鹹菜鬧到多早晚？」 || 賈母道：「拿稀飯來吃些罷。」,rice,pending_manual_review_do_not_auto_add
+菓餅,菓餅,餅,2,JPM,true,false,二人只在樓上說話未了，只見武大買了些肉菜菓餅歸來，放在廚下。 || 煮出茶來，西門慶行囊中帶得乾鷄臘肉、菓餅棋子之類，晚夕與何千戶胡亂食得一頓。,wheat,pending_manual_review_do_not_auto_add
+家常飯,家常飯,飯,2,"JPM,RS",true,false,山妻稚子家常飯，不害相思不損錢。 || 今蒙賜顧，寬坐一坐，小弟備個家常飯，休嫌輕慢。」,rice,pending_manual_review_do_not_auto_add
+烙餅,烙餅,餅,2,JPM,true,false,預備下熬的粥兒又不吃，忽剌八新娘興出來要烙餅，做湯。 || 李瓶兒見潘姥姥過來，連忙讓在炕上坐的，教迎春安排酒席烙餅，晚夕說話，坐半夜纔睡。,wheat,pending_manual_review_do_not_auto_add
+齋飯,齋飯,飯,2,JPM,false,false,吃了一日齋飯，他漢子先家去了； || 西門慶問了一遍，即令來保廂房中管待齋飯，吩咐明日來討囬書。,rice,pending_manual_review_do_not_auto_add
+水飯,水飯,飯,2,JPM,true,false,榛松泡茶，割肉水飯。 || 當日三個吃至掌燈時候，還等著後邊拏出綠荳白米水飯來，吃了纔去。,rice,pending_manual_review_do_not_auto_add
+吃完飯,吃完飯,飯,2,"JPM,RLC",false,false,陳經濟已是陪應伯爵在捲棚內吃完飯，等的心裏火發。 || 賈璉沒吃完飯，旺兒來說：「外頭請爺呢，賴大回來了。」,rice,pending_manual_review_do_not_auto_add
+麵餅,麵餅,麵,2,"JPM,RS",true,false,婦人洗手剔甲，烙了一筯麵餅。 || 王冕自到廚下烙了一斤麵餅，炒了一盤韭菜，自捧出來，陪著。,wheat,pending_manual_review_do_not_auto_add
+糕餅,糕餅,餅,2,JPM,true,false,也不用粥，先吃了些乾糕餅食之類，就雙手捧藥，對天禱告。 || 小弟兩三歲時節，他也纔夠四五歲，那時就同吃糖糕餅菓之類，也沒些兒爭論。,wheat,pending_manual_review_do_not_auto_add
+飯菜,飯菜,飯,2,JPM,false,false,那兩個小廝擺完小菜，就拏上大壺酒來，不住的拏上廿碗下飯菜兒：蒜燒荔枝肉、蔥白椒料桂皮煮的爛羊肉、燒魚、燒鷄、酥鴨、熟肚之類，說不得許多色樣。 || 當下各取飯菜，四散正吃。,rice,pending_manual_review_do_not_auto_add
+米飯,米飯,米,2,JPM,true,false,還有一道米飯兒未曾上哩。」 || 充飢吃了三斗米飯，點心吃了一大缸酒。,rice,pending_manual_review_do_not_auto_add
+黃米,黃米,米,2,JPM,false,false,只顧跪著他，求告他黃米頭兒，教他張致！ || 那房內幾缸黃米酒，哄我是甚毒藥汁；,rice,pending_manual_review_do_not_auto_add
+飯來張口,飯來張口,飯,2,"JPM,RLC",false,false,那婆子道：「我的奶奶，你飯來張口，水來濕手。 || 你們深宅大院，水來伸手，飯來張口，只知雞蛋是平常東西，哪裏知道外頭買賣的行市呢？,rice,pending_manual_review_do_not_auto_add
+米面,米面,米,2,JPM,false,false,到年終，人戶們還有些鷄鵝豚米面見相送。 || 收起行裝，餵飽頭口，裝載米面，伴當跟隨，臨出門與了雪娥三兩銀子，吩咐劉二：「好生看顧他，休教人欺負！」,rice,pending_manual_review_do_not_auto_add
+泡飯,泡飯,飯,2,"JPM,RLC",true,false,丫頭們不知好歹，與了他些肉湯子泡飯吃了。 || 只將湯泡飯，吃了一碗，揀了兩塊腌鵝，就不吃了。,rice,pending_manual_review_do_not_auto_add
+現成飯,現成飯,飯,2,RS,false,false,如今沒奈何，把你僱在間壁人家放牛，每月可以得他幾錢銀子，你又有現成飯喫，只在明日就要去了。」 || 人生世上，難得的是這碗現成飯，只管『稂不稂莠不莠』的到幾時？,rice,pending_manual_review_do_not_auto_add
+米湯,米湯,米,2,"RLC,RS",true,false,不想春氣漸深，肝木剋了脾土，每日只喫兩碗米湯，臥床不起。 || 次日清晨，襲人已是夜間出了汗，覺得輕鬆了些，只吃些米湯靜養。,rice,pending_manual_review_do_not_auto_add
+等米下鍋,等米下鍋,米,2,"RLC,RS",false,false,分明知道我等米下鍋，要殺我的巧。 || 書辦道：「我在這衙門已經三代了，外頭也有些體面，家裏還過得，就規規矩矩伺候本官升了還能夠，不像那些等米下鍋的。」,rice,pending_manual_review_do_not_auto_add
+帶飯,帶飯,飯,2,RS,true,false,因叫堂管先拿賣鴨子來喫酒，再炒肉片帶飯來。 || 先把魚和板鴨拿來喫酒，留著肘子，再做三分銀子湯，帶飯上來。,rice,pending_manual_review_do_not_auto_add
+麵條,麵條,麵,2,"RLC,RS",true,false,余殷喫的差不多，揀了兩根麵條，在桌上彎彎曲曲做了一個來龍，睜著眼道：「我這地要出個狀元！ || 我也吃不慣那個麵條子，早起也沒好生吃，才剛餓了，我已告訴了柳嫂子，先給我做一碗湯，盛半碗粳米飯，送到我這裏，吃了就完事。,wheat,pending_manual_review_do_not_auto_add
+米粒,米粒,米,2,RLC,false,false,當日這英蓮，我們天天哄他玩耍，極相熟的，所以隔了七八年，雖模樣兒出脫的齊整，然大段未改，所以認得，且他眉心中原有米粒大的一點胭脂，從胎裏帶來的。 || 右耳根內只塞著米粒大小的一個小玉塞子，左耳上單一個白果大小的硬紅鑲金大墜子，越顯的面如滿月猶白，眼似秋水還清。,rice,pending_manual_review_do_not_auto_add
+麵茶,麵茶,麵,2,RLC,true,false,一時李紈盥洗已畢，大家吃麵茶。 || 這都是太太的話，你們快告訴去，立逼他快來，老爺在上屋裏等他們吃麵茶呢。,wheat,pending_manual_review_do_not_auto_add
+熟飯,熟飯,飯,1,JPM,false,false,他們說親時又沒我，做成的熟飯兒怎肯搭上老身一份？,rice,pending_manual_review_do_not_auto_add
+黃米麵,黃米麵,米,1,JPM,true,false,婦人安排酒飯，與薛嫂兒正吃著，只見他姑娘家使了小廝安童，盒子裏挎著鄉裏來的四塊黃米麵棗兒糕、兩塊糖、十幾個艾窩窩，就來問：「曾受了那人家插定不曾？,rice,pending_manual_review_do_not_auto_add
+麵糊,麵糊,麵,1,JPM,true,false,恰掉在麵糊盆內一般，乞那廝局騙了，說你家中有事，上東京去了。,wheat,pending_manual_review_do_not_auto_add
+米麥,米麥,米,1,JPM,true,false,米麥成倉，騾馬成羣，奴僕成行。,rice,pending_manual_review_do_not_auto_add
+米醋,米醋,米,1,JPM,false,false,你老米醋——挨著做。,rice,pending_manual_review_do_not_auto_add
+玉米面,玉米面,米,1,JPM,false,false,正說著，迎春從上邊拏下一盤子燒鵝肉，一碟玉米面玫瑰菓餡蒸餅兒與奶子吃，看見便道：「賊囚，你在這裏笑甚麼，不在上邊看酒？」,rice,pending_manual_review_do_not_auto_add
+稻米飯,稻米飯,米,1,JPM,true,false,西門慶陪他吃了茶，擡上八仙桌來，先擺飯，就是十二碗嗄飯，上新稻米飯。,rice,pending_manual_review_do_not_auto_add
+玉米麵,玉米麵,米,1,JPM,true,false,登時四盤四碗拏來，桌上擺了許多嗄飯，吃不了，又是兩大盤玉米麵鵝油蒸餅兒堆集滿滿的。,rice,pending_manual_review_do_not_auto_add
+做飯吃,做飯吃,飯,1,JPM,false,false,婆子打發西門慶出門，做飯吃了，鎖了房門，慢慢來到牛皮巷婦人家。,rice,pending_manual_review_do_not_auto_add
+炒麵,炒麵,麵,1,JPM,true,false,婦人道：「剛纔做的熱騰騰的飯兒，炒麵觔兒，你吃些。」,wheat,pending_manual_review_do_not_auto_add
+大餅,大餅,餅,1,JPM,true,false,婆子道：「被我如此支吾，調的他喜歡了，倒與我些茶吃，賞了我兩個大餅錠，出來了。」,wheat,pending_manual_review_do_not_auto_add
+鬆餅,鬆餅,餅,1,JPM,true,false,又有純蜜蓋柿、透糖大棗、酥油鬆餅、芝麻象眼、骨牌減煠、蜜潤縧環；,wheat,pending_manual_review_do_not_auto_add
+一鍋粥,一鍋粥,粥,1,JPM,false,false,尋出沒曾打成一鍋粥？」,rice,pending_manual_review_do_not_auto_add
+菽麥,菽麥,麥,1,JPM,false,false,理刑副千戶西門慶：本係市井棍徒，夤緣陞職，濫冒武功，菽麥不知，一丁不識。,wheat,pending_manual_review_do_not_auto_add
+酒醉飯飽,酒醉飯飽,飯,1,JPM,false,false,登時把胡僧吃的楞子眼兒，便道：「貧僧酒醉飯飽，足可以夠了。」,rice,pending_manual_review_do_not_auto_add
+過水麵,過水麵,麵,1,JPM,true,false,後邊做著過水麵，等我叫小廝拏麵來咱們吃。」,wheat,pending_manual_review_do_not_auto_add
+畫餅,畫餅,餅,1,JPM,false,false,那日裡恩情翻成做畫餅！」,wheat,pending_manual_review_do_not_auto_add
+餵飯,餵飯,飯,1,JPM,false,false,只見迎春走過去，兩個閃的走開了，假做尋貓兒餵飯，到後邊去了。,rice,pending_manual_review_do_not_auto_add
+小米飯,小米飯,米,1,JPM,true,false,因此上那老娘兒思想那大的孩兒，掉不下的心腸，時常在家啼哭，忽一日，那孩子問著母親說道：「娘，這等清平世界，孩兒們又沒的打攪你，頓頓兒小米飯兒，咱家也盡挨的過。,rice,pending_manual_review_do_not_auto_add
+小米兒粥,小米兒粥,米,1,JPM,true,false,金蓮叫那老頭子：「問你家媽媽兒，吃小米兒粥不吃？」,rice,pending_manual_review_do_not_auto_add
+米元章,米元章,米,1,JPM,false,false,少頃，吃了茶，王三官見西門慶廳上錦屏羅列，四壁掛四軸金碧山水，座上鋪著綠錦緞鑲嵌貂鼠椅座，地下氍毹匝地，正中間黃銅四方屏，水磨的耀目爭輝，上面牌扁下書「承恩」二字，係米元章妙筆。,rice,pending_manual_review_do_not_auto_add
+麵食,麵食,麵,1,JPM,true,false,各人隨身帶著些乾糧麵食，借了燈火來，熬了些荳粥，人各吃一頓；,wheat,pending_manual_review_do_not_auto_add
+米倉,米倉,米,1,JPM,true,false,在那屋裡也不是守靈，屬米倉的，上半夜搖鈴，下半夜丫頭們聽的好梆聲！」,rice,pending_manual_review_do_not_auto_add
+粟米,粟米,米,1,JPM,false,false,不一時，燉爛了鴿子雛兒，小玉拏粥上來，十香甜醬瓜茄，粳粟米粥兒。,rice,pending_manual_review_do_not_auto_add
+春餅,春餅,餅,1,JPM,true,false,蘸生醬吃了半畦蒜，卷春餅𠳹了兩擔韭。,wheat,pending_manual_review_do_not_auto_add
+熱飯,熱飯,飯,1,JPM,false,false,不一時，一丈青蓋了一錫鍋熱飯，一大碗雜熬下飯，兩碟菜蔬，說道：「好呀，旺官兒在這裡。」,rice,pending_manual_review_do_not_auto_add
+餅乾,餅乾,餅,1,JPM,false,false,冷燒餅乾咽無茶送。,wheat,pending_manual_review_do_not_auto_add
+魚米之鄉,魚米之鄉,米,1,JPM,true,false,那裡魚米之鄉，舟船輻輳之地，錢糧極廣，清幽瀟灑。,rice,pending_manual_review_do_not_auto_add
+兩碗飯,兩碗飯,飯,1,JPM,false,false,這潘五進門不問長短，把雪娥先打了一頓，睡了兩日，只與他兩碗飯吃。,rice,pending_manual_review_do_not_auto_add
+酥餅,酥餅,餅,1,JPM,true,false,愛姐與王六兒商議，買了一副豬蹄、兩隻燒鴨、兩尾鮮魚、一盒酥餅，在樓上磨墨揮筆，拂開花箋，寫封柬帖，使八老送到城中與經濟去。,wheat,pending_manual_review_do_not_auto_add
+清茶淡飯,清茶淡飯,飯,1,JPM,false,false,話分兩頭，單表葛翠屏與韓愛姐，自從春梅去後，兩個在家清茶淡飯，守節持貞，過其日月。,rice,pending_manual_review_do_not_auto_add
+乾飯,乾飯,飯,1,JPM,true,false,那老婆婆炕上柴竃，登時做出一大鍋稗稻插荳子乾飯，又切了兩大盤生菜，撮上一把鹽。,rice,pending_manual_review_do_not_auto_add
+耿餅,耿餅,餅,1,RS,true,false,他慌忙打開行李，取出一匹繭紬，一包耿餅，拿過去拜謝了秦老。,wheat,pending_manual_review_do_not_auto_add
+打麥場,打麥場,麥,1,RS,true,false,秦老在打麥場上放下一張桌子，兩人小飲。,wheat,pending_manual_review_do_not_auto_add
+牛肉麵,牛肉麵,麵,1,RS,true,false,喫完了茶，和尚又下了一箸牛肉麵喫了，各自散訖。,wheat,pending_manual_review_do_not_auto_add
+米爛成倉,米爛成倉,米,1,RS,false,false,趙氏在家掌管家務，真個是錢過北斗，米爛成倉，僮僕成群，牛馬成行，享福度日。,rice,pending_manual_review_do_not_auto_add
+麵粉,麵粉,麵,1,RS,true,false,掌舵的道：「雲片糕無過是些瓜仁、核桃、洋糖、麵粉做成的了，有甚麼東西？」,wheat,pending_manual_review_do_not_auto_add
+江米,江米,米,1,RS,false,false,次日，竟叫人來把荀進士的行李搬在江米巷自己下處同住。,rice,pending_manual_review_do_not_auto_add
+饘粥,饘粥,粥,1,RS,false,false,況做秀才的時候，原有幾畝薄產，可供饘粥；,rice,pending_manual_review_do_not_auto_add
+燒飯,燒飯,飯,1,RS,true,false,不多時，老嫗糴米回來，往廚下燒飯去了。,rice,pending_manual_review_do_not_auto_add
+飯前,飯前,飯,1,RS,false,false,老先生此症，當用四君子，加入二陳，飯前溫服。,rice,pending_manual_review_do_not_auto_add
+買飯,買飯,飯,1,RS,false,false,那晚在差人家，兩口子商議，要把這個舊枕箱拿出去賣幾十個錢來買飯喫。,rice,pending_manual_review_do_not_auto_add
+薄餅,薄餅,餅,1,RS,true,false,恰好一個鄉里人捧著許多盪麵薄餅來賣，又有一籃子煮熟的牛肉。,wheat,pending_manual_review_do_not_auto_add
+柴米油鹽,柴米油鹽,米,1,RS,true,false,虞博士到館去了，這小小廝每早到三里路外鎮市上買些柴米油鹽小菜之類，回家與娘子度日。,rice,pending_manual_review_do_not_auto_add
+麵碗,麵碗,麵,1,RS,true,false,主人請諸位用了醋，把這青菜炒肉夾了許多堆在麵碗頭上。,wheat,pending_manual_review_do_not_auto_add
+數米量柴,數米量柴,米,1,RS,false,false,數米量柴之外，別有經綸。,rice,pending_manual_review_do_not_auto_add
+噴飯,噴飯,飯,1,RLC,false,false,竟不如我半世親睹親聞的這幾個女子，雖不敢說強似前代書中所有之人，但事跡原委，亦可以消愁破悶，也有幾首歪詩熟話，可以噴飯供酒。,rice,pending_manual_review_do_not_auto_add
+飯粒,飯粒,飯,1,RLC,true,false,當日林如海教女以惜福養身，云飯後務待飯粒咽盡，過一時再吃茶，方不傷脾胃。,rice,pending_manual_review_do_not_auto_add
+麥冬,麥冬,麥,1,RLC,true,false,百般請醫療治，諸如肉桂、附子、鱉甲、麥冬、玉竹等藥，吃了有幾十斤下去，也不見個動靜。,wheat,pending_manual_review_do_not_auto_add
+餅子,餅子,餅,1,RLC,false,false,這香的氣味奇怪，不是那些香餅子、香球子、香袋兒的香。」,wheat,pending_manual_review_do_not_auto_add
+臘八粥,臘八粥,粥,1,RLC,true,false,寶玉又謅道：「林子洞裏原來有一群耗子精，那一年臘月初七老耗子升座議事，說：『明兒是臘八兒了，世上的人都熬臘八粥，如今我們洞裏果品短少，須得趁此打劫些個來才好。』,rice,pending_manual_review_do_not_auto_add
+一米,一米,米,1,RLC,false,false,西墻上當中掛著一米襄陽「煙雨圖」。,rice,pending_manual_review_do_not_auto_add
+弄飯,弄飯,飯,1,RLC,false,false,不如園子後門裏頭的五間大房子，橫豎有女人們上夜的，挑兩個廚子女人在那裏單給他姐妹們弄飯。,rice,pending_manual_review_do_not_auto_add
+飯盒,飯盒,飯,1,RLC,false,false,就有大觀園中媳婦捧了飯盒來，侍書、素雲早已抬過一張小飯桌來，平兒也忙著上菜。,rice,pending_manual_review_do_not_auto_add
+白飯,白飯,飯,1,RLC,true,false,我勸他們，細米白飯，每日肥雞大鴨子，將就些兒也罷了。,rice,pending_manual_review_do_not_auto_add
+餅餡,餅餡,餅,1,RLC,true,false,唬得他男人忙跪下求，說：『並不是奶奶的腳骯髒，只因昨兒喝多了黃酒，又吃了月餅餡子，所以今日有些作酸呢！』」,wheat,pending_manual_review_do_not_auto_add
