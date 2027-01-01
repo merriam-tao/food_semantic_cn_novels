@@ -54,15 +54,14 @@ Across the three Ming–Qing novels (**275 chapters**, **1,235,904 lexical token
 
 ## Table 5 — Cross-Novel Cosine Similarity & Window Robustness (`w=5` vs. `w=10`)
 
-| Category | Pair | `w=5` | `w=10` (Full) | `w=10` (Common) | `|Δ|` (Full) |
+| Category | Pair | w=5 | w=10 (Full) | w=10 (Common) | \|Δ\| (Full) |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Rice | `JPM_Rice vs. RS_Rice` | 0.0015 | 0.0037 | 0.0044 | 0.0022 |
-| Rice | `JPM_Rice vs. RLC_Rice` | 0.0135 | 0.0220 | 0.0352 | 0.0085 |
-| Rice | `RS_Rice vs. RLC_Rice` | 0.0498 | 0.0301 | 0.0502 | 0.0197 |
-| Wheat | `JPM_Wheat vs. RS_Wheat` | 0.0510 | 0.0315 | 0.0430 | 0.0195 |
-| Wheat | `JPM_Wheat vs. RLC_Wheat` | 0.0155 | 0.0054 | 0.0102 | 0.0101 |
-| Wheat | `RS_Wheat vs. RLC_Wheat` | 0.0782 | 0.0259 | 0.0488 | 0.0523 |
-
+| Rice | JPM_Rice vs. RS_Rice | 0.0015 | 0.0037 | 0.0044 | 0.0022 |
+| Rice | JPM_Rice vs. RLC_Rice | 0.0135 | 0.0220 | 0.0352 | 0.0085 |
+| Rice | RS_Rice vs. RLC_Rice | 0.0498 | 0.0301 | 0.0502 | 0.0197 |
+| Wheat | JPM_Wheat vs. RS_Wheat | 0.0510 | 0.0315 | 0.0430 | 0.0195 |
+| Wheat | JPM_Wheat vs. RLC_Wheat | 0.0155 | 0.0054 | 0.0102 | 0.0101 |
+| Wheat | RS_Wheat vs. RLC_Wheat | 0.0782 | 0.0259 | 0.0488 | 0.0523 |
 ---
 
 ## Table 6 — Intrinsic Extraction Evaluation (Binary Strict, `n = 180`)
